@@ -98,6 +98,49 @@
       "collections": []
     },
     {
+      "title": "2 Days in Paris",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 6.255,
+      "streaming": [
+        "Prime Video"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "actors": [
+        "Julie Delpy",
+        "Adam Goldberg",
+        "Daniel Brühl",
+        "Adan Jodorowsky",
+        "Alexandre Nahon",
+        "Albert Delphy",
+        "Alexia Landeau",
+        "Vanessa Seward",
+        "Marie Pillet"
+      ],
+      "directors": [
+        "Julie Delpy"
+      ],
+      "writers": [
+        "Julie Delpy"
+      ],
+      "composer": null,
+      "duration": "96 min",
+      "plot": "Marion and Jack try to rekindle their relationship with a visit to Paris, home of Marion's parents — and several of her ex-boyfriends.",
+      "fsk": 12,
+      "year": "2007",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/4yf8vcgJtADTTPP0Ltq2KhqLfdE.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/2 Days in Paris (2007).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
       "title": "40 Dates and 40 Nights",
       "rating": 0.0,
       "hasRating": true,
@@ -352,6 +395,53 @@
       "bookmarked": false,
       "image": "https://m.media-amazon.com/images/M/MV5BYTQ0NDI2NzItZjNiOC00ZDc0LWJiNGMtMzZmMGM2NmVjMmJkXkEyXkFqcGc@._V1_SX300.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/A Different Man (2024).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "A Dog's Purpose",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 7.6,
+      "streaming": [],
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Family",
+        "Drama"
+      ],
+      "actors": [
+        "Josh Gad",
+        "KJ Apa",
+        "Britt Robertson",
+        "Juliet Rylance",
+        "Luke Kirby",
+        "John Ortiz",
+        "Kirby Howell-Baptiste",
+        "Pooch Hall",
+        "Bryce Gheisar"
+      ],
+      "directors": [
+        "Lasse Hallström"
+      ],
+      "writers": [
+        "Cathryn Michon",
+        "Audrey Wells",
+        "W. Bruce Cameron",
+        "Maya Forbes",
+        "Wallace Wolodarsky"
+      ],
+      "composer": null,
+      "duration": "100 min",
+      "plot": "A dog goes on quest to discover his purpose in life over the course of several lifetimes with multiple owners.",
+      "fsk": 6,
+      "year": "2017",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/3jcNvhtVQe5Neoffdic39fRactM.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/A Dog's Purpose (2017).md",
       "type": "🎬 Film",
       "collections": []
     },
@@ -1019,6 +1109,51 @@
       "collections": []
     },
     {
+      "title": "Anna",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 6.719,
+      "streaming": [
+        "Prime Video",
+        "DVD"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "actors": [
+        "Sasha Luss",
+        "Helen Mirren",
+        "Luke Evans",
+        "Cillian Murphy",
+        "Lera Abova",
+        "Alexander Petrov",
+        "Nikita Pavlenko",
+        "Anna Krippa",
+        "Aleksey Maslodudov"
+      ],
+      "directors": [
+        "Luc Besson"
+      ],
+      "writers": [
+        "Luc Besson"
+      ],
+      "composer": null,
+      "duration": "119 min",
+      "plot": "Beneath Anna Poliatova's striking beauty lies a secret that will unleash her indelible strength and skill to become one of the world's most feared government assassins.",
+      "fsk": 16,
+      "year": "2019",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/2U0oAVAE0lDRhNmJPPYhDW9kQ8t.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Anna (2019).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
       "title": "Anyone But You",
       "rating": 3.5,
       "hasRating": true,
@@ -1499,7 +1634,14 @@
         "Jon Hamm",
         "Lily James",
         "Kevin Spacey",
-        "Jamie Foxx"
+        "Jamie Foxx",
+        "Eiza González",
+        "Micah Howard",
+        "Morgan Brown",
+        "CJ Jones",
+        "Sky Ferreira",
+        "Hudson Meek",
+        "Lanny Joon"
       ],
       "directors": [
         "Edgar Wright"
@@ -1671,7 +1813,8 @@
       "hasRating": true,
       "onlineRating": 8.5,
       "streaming": [
-        "Prime Video"
+        "Prime Video",
+        "DVD"
       ],
       "genres": [
         "Adventure",
@@ -1681,7 +1824,18 @@
       "actors": [
         "Michael J. Fox",
         "Christopher Lloyd",
-        "Lea Thompson"
+        "Lea Thompson",
+        "Crispin Glover",
+        "Tom Wilson",
+        "Claudia Wells",
+        "Marc McClure",
+        "Wendie Jo Sperber",
+        "George DiCenzo",
+        "Frances Lee McCain",
+        "James Tolkan",
+        "J.J. Cohen",
+        "Casey Siemaszko",
+        "Billy Zane"
       ],
       "directors": [
         "Robert Zemeckis"
@@ -1693,7 +1847,7 @@
       "composer": "Alan Silvestri",
       "duration": "116 min",
       "plot": "Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown.",
-      "fsk": 6,
+      "fsk": 12,
       "year": "1985",
       "watched": true,
       "watchingNow": false,
@@ -1715,7 +1869,8 @@
       "hasRating": true,
       "onlineRating": 7.8,
       "streaming": [
-        "Prime Video"
+        "Prime Video",
+        "DVD"
       ],
       "genres": [
         "Adventure",
@@ -1725,7 +1880,16 @@
       "actors": [
         "Michael J. Fox",
         "Christopher Lloyd",
-        "Lea Thompson"
+        "Lea Thompson",
+        "Tom Wilson",
+        "Elisabeth Shue",
+        "James Tolkan",
+        "Jeffrey Weissman",
+        "Casey Siemaszko",
+        "Billy Zane",
+        "J.J. Cohen",
+        "Charles Fleischer",
+        "Elijah Wood"
       ],
       "directors": [
         "Robert Zemeckis"
@@ -1758,7 +1922,9 @@
       "rating": 7.5,
       "hasRating": true,
       "onlineRating": 7.5,
-      "streaming": [],
+      "streaming": [
+        "DVD"
+      ],
       "genres": [
         "Adventure",
         "Comedy",
@@ -1767,7 +1933,16 @@
       "actors": [
         "Michael J. Fox",
         "Christopher Lloyd",
-        "Mary Steenburgen"
+        "Mary Steenburgen",
+        "Tom Wilson",
+        "Lea Thompson",
+        "Elisabeth Shue",
+        "Matt Clark",
+        "Richard Dysart",
+        "Pat Buttram",
+        "Harry Carey Jr.",
+        "Dub Taylor",
+        "James Tolkan"
       ],
       "directors": [
         "Robert Zemeckis"
@@ -1779,7 +1954,7 @@
       "composer": "Alan Silvestri",
       "duration": "118 min",
       "plot": "Stranded in 1955, Marty McFly learns about the death of Doc Brown in 1885 and must travel back in time to save him. With no fuel readily available for the DeLorean, the two must figure how to escape the Old West before Emmett is m...",
-      "fsk": 12,
+      "fsk": 6,
       "year": "1990",
       "watched": true,
       "watchingNow": false,
@@ -2417,6 +2592,57 @@
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Bounce (2000).md",
       "type": "🎬 Film",
       "collections": []
+    },
+    {
+      "title": "Merida",
+      "rating": 6.5,
+      "hasRating": true,
+      "onlineRating": 7.034,
+      "streaming": [
+        "Disney+",
+        "DVD"
+      ],
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "actors": [
+        "Kelly Macdonald",
+        "Emma Thompson",
+        "Billy Connolly",
+        "Julie Walters",
+        "Robbie Coltrane"
+      ],
+      "directors": [
+        "Mark Andrews",
+        "Brenda Chapman"
+      ],
+      "writers": [
+        "Irene Mecchi",
+        "Mark Andrews",
+        "Brenda Chapman",
+        "Steve Purcell"
+      ],
+      "composer": null,
+      "duration": "93 min",
+      "plot": "In the mystical Scottish Highlands, Merida is the princess of a kingdom ruled by King Fergus and Queen Elinor. An unruly daughter and an accomplished archer, Merida one day defies a sacred custom of the land and inadvertently brings turmoil to the kingdom. In an attempt to set things right, Merida seeks out an eccentric old Wise Woman and is granted an ill-fated wish. Also figuring into Merida's quest — and serving as comic relief — are the kingdom's three lords: the enormous Lord MacGuffin, the surly Lord Macintosh, and the disagreeable Lord Dingwall.",
+      "fsk": 6,
+      "year": "2012",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/1XAuDtMWpL0sYSFK0R6EZate2Ux.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Brave (2012).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Disney Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Disney Collection.md"
+        }
+      ]
     },
     {
       "title": "Bugonia",
@@ -4366,6 +4592,48 @@
       "collections": []
     },
     {
+      "title": "Don Jon",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 6.017,
+      "streaming": [],
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "actors": [
+        "Joseph Gordon-Levitt",
+        "Scarlett Johansson",
+        "Julianne Moore",
+        "Tony Danza",
+        "Glenne Headly",
+        "Brie Larson",
+        "Lindsey Broad",
+        "Rob Brown",
+        "Jeremy Luke"
+      ],
+      "directors": [
+        "Joseph Gordon-Levitt"
+      ],
+      "writers": [
+        "Joseph Gordon-Levitt"
+      ],
+      "composer": null,
+      "duration": "90 min",
+      "plot": "A New Jersey guy dedicated to his family, friends, and church, develops unrealistic expectations from watching porn and works to find happiness and intimacy with his potential true love.",
+      "fsk": 16,
+      "year": "2013",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/uh8bwvgGXeUKzdL4oSul9zxyTcd.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Don Jon (2013).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
       "title": "Dracula – Die Auferstehung",
       "rating": 6.5,
       "hasRating": true,
@@ -5143,6 +5411,195 @@
       ]
     },
     {
+      "title": "Emily the Criminal",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 6.649,
+      "streaming": [],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "actors": [
+        "Aubrey Plaza",
+        "Theo Rossi",
+        "Megalyn Echikunwoke",
+        "Gina Gershon",
+        "Jonathan Avigdori",
+        "Bernardo Badillo",
+        "Craig Stark",
+        "John Billingsley",
+        "Kim Yarbrough"
+      ],
+      "directors": [
+        "John Patton Ford"
+      ],
+      "writers": [
+        "John Patton Ford"
+      ],
+      "composer": null,
+      "duration": "97 min",
+      "plot": "Desperate for income, Emily takes a shady gig buying goods with stolen credit cards supplied by a charismatic middleman named Youcef. Seduced by the quick cash and illicit thrills, they hatch a plan to take their business to the next level.",
+      "fsk": 16,
+      "year": "2022",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/iZvzMpREGiqDQ5eYbx8z70qPgst.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Emily the Criminal (2022).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "Enola Holmes",
+      "rating": 5.5,
+      "hasRating": true,
+      "onlineRating": 7.219,
+      "streaming": [
+        "Netflix"
+      ],
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Crime"
+      ],
+      "actors": [
+        "Millie Bobby Brown",
+        "Henry Cavill",
+        "Sam Claflin",
+        "Helena Bonham Carter",
+        "Louis Partridge",
+        "Adeel Akhtar",
+        "Fiona Shaw",
+        "Frances de la Tour",
+        "Burn Gorman"
+      ],
+      "directors": [
+        "Harry Bradbeer"
+      ],
+      "writers": [
+        "Jack Thorne"
+      ],
+      "composer": null,
+      "duration": "124 min",
+      "plot": "While searching for her missing mother, intrepid teen Enola Holmes uses her sleuthing skills to outsmart big brother Sherlock and help a runaway lord.",
+      "fsk": 12,
+      "year": "2020",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/riYInlsq2kf1AWoGm80JQW5dLKp.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Enola Holmes (2020).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Sherlock Holmes Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Sherlock Holmes Collection.md"
+        }
+      ]
+    },
+    {
+      "title": "Enola Holmes 2",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 7.406,
+      "streaming": [
+        "Netflix"
+      ],
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Crime"
+      ],
+      "actors": [
+        "Millie Bobby Brown",
+        "Henry Cavill",
+        "David Thewlis",
+        "Louis Partridge",
+        "Susan Wokoma",
+        "Adeel Akhtar",
+        "Sharon Duncan-Brewster",
+        "Helena Bonham Carter",
+        "Sofia Stavrinou"
+      ],
+      "directors": [
+        "Harry Bradbeer"
+      ],
+      "writers": [
+        "Jack Thorne"
+      ],
+      "composer": null,
+      "duration": "131 min",
+      "plot": "Enola takes on her first official case as a detective, but to solve the mystery of a missing girl, she'll need help from friends — and brother Sherlock.",
+      "fsk": 12,
+      "year": "2022",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Enola Holmes 2 (2022).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Sherlock Holmes Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Sherlock Holmes Collection.md"
+        }
+      ]
+    },
+    {
+      "title": "Enola Holmes 3",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 6.81,
+      "streaming": [
+        "Netflix"
+      ],
+      "genres": [
+        "Adventure",
+        "Crime",
+        "Mystery"
+      ],
+      "actors": [
+        "Millie Bobby Brown",
+        "Henry Cavill",
+        "Helena Bonham Carter",
+        "Louis Partridge",
+        "Himesh Patel",
+        "Sharon Duncan-Brewster",
+        "Hattie Morahan",
+        "Susan Wokoma",
+        "Joe Azzopardi"
+      ],
+      "directors": [
+        "Philip Barantini"
+      ],
+      "writers": [
+        "Jack Thorne"
+      ],
+      "composer": null,
+      "duration": "109 min",
+      "plot": "Adventure follows detective Enola Holmes to Malta, where her plans to tie the knot unravel when Sherlock's disappearance plunges her into a perilous case.",
+      "fsk": 12,
+      "year": "2026",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Enola Holmes 3 (2026).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Sherlock Holmes Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Sherlock Holmes Collection.md"
+        }
+      ]
+    },
+    {
       "title": "Vergiss mein nicht!",
       "rating": 0.0,
       "hasRating": true,
@@ -5914,6 +6371,51 @@
       "bookmarked": false,
       "image": "https://m.media-amazon.com/images/M/MV5BNWRlZmU3ZTItM2JlYi00YTg1LTgxNTItMjMyNzIyZWY5YWJmXkEyXkFqcGc@._V1_SX300.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Fountain of Youth (2025).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "Free Guy",
+      "rating": 6.5,
+      "hasRating": true,
+      "onlineRating": 7.445,
+      "streaming": [
+        "Disney+"
+      ],
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Ryan Reynolds",
+        "Jodie Comer",
+        "Lil Rel Howery",
+        "Joe Keery",
+        "Utkarsh Ambudkar",
+        "Taika Waititi",
+        "Channing Tatum",
+        "Aaron W Reed",
+        "Britne Oldford"
+      ],
+      "directors": [
+        "Shawn Levy"
+      ],
+      "writers": [
+        "Matt Lieberman",
+        "Zak Penn"
+      ],
+      "composer": null,
+      "duration": "115 min",
+      "plot": "A bank teller discovers he is actually a background player in an open-world video game, and decides to become the hero of his own story. Now, in a world where there are no limits, he is determined to be the guy who saves his world his way before it's too late.",
+      "fsk": 12,
+      "year": "2021",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Free Guy (2021).md",
       "type": "🎬 Film",
       "collections": []
     },
@@ -6978,6 +7480,91 @@
       ]
     },
     {
+      "title": "Happiest Season",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 7.079,
+      "streaming": [],
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "actors": [
+        "Kristen Stewart",
+        "Mackenzie Davis",
+        "Mary Steenburgen",
+        "Victor Garber",
+        "Alison Brie",
+        "Mary Holland",
+        "Dan Levy",
+        "Burl Moseley",
+        "Aubrey Plaza"
+      ],
+      "directors": [
+        "Clea DuVall"
+      ],
+      "writers": [
+        "Clea DuVall",
+        "Mary Holland"
+      ],
+      "composer": null,
+      "duration": "102 min",
+      "plot": "A young woman's plans to propose to her girlfriend while at her family's annual holiday party are upended when she discovers her partner hasn't yet come out to her conservative parents.",
+      "fsk": 6,
+      "year": "2020",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/vzec9kkOSE93tygyfOktedkeOQ.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Happiest Season (2020).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "Der Jahrestag",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 5.751,
+      "streaming": [
+        "Netflix"
+      ],
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "actors": [
+        "Noël Wells",
+        "Ben Schwartz",
+        "Joe Pantoliano",
+        "Annie Potts",
+        "Leonardo Nam",
+        "Rahul Kohli",
+        "Kate Berlant",
+        "Isidora Goreshter",
+        "Molly Schreiber"
+      ],
+      "directors": [
+        "Jared Stern"
+      ],
+      "writers": [
+        "Jared Stern"
+      ],
+      "composer": null,
+      "duration": "78 min",
+      "plot": "A quirky couple spends their three-year dating anniversary looking back at their relationship and contemplating whether they should break up.",
+      "fsk": 12,
+      "year": "2018",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/nQYX248aotb6ma6QxJ14utYEYoD.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Happy Anniversary (2018).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
       "title": "Harry Potter und die Kammer des Schreckens",
       "rating": 7.0,
       "hasRating": true,
@@ -7993,6 +8580,54 @@
       "bookmarked": false,
       "image": "https://m.media-amazon.com/images/M/MV5BMTU4MjI5NTEyNV5BMl5BanBnXkFtZTcwNjQ1NTMzMg@@._V1_SX300.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/I Love You Man (2009).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "Ice Age",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 7.381,
+      "streaming": [
+        "DVD",
+        "Disney+"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Adventure"
+      ],
+      "actors": [
+        "Ray Romano",
+        "John Leguizamo",
+        "Denis Leary",
+        "Goran Višnjić",
+        "Jack Black",
+        "Cedric The Entertainer",
+        "Stephen Root",
+        "Diedrich Bader",
+        "Alan Tudyk"
+      ],
+      "directors": [
+        "Chris Wedge"
+      ],
+      "writers": [
+        "Michael J. Wilson",
+        "Peter Ackerman",
+        "Michael Berg"
+      ],
+      "composer": null,
+      "duration": "81 min",
+      "plot": "Manny the mammoth, Sid the loquacious sloth, and Diego the sabre-toothed tiger go on a comical quest to return a human baby back to his father, across a world on the brink of an ice age.",
+      "fsk": 0,
+      "year": "2002",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Ice Age (2002).md",
       "type": "🎬 Film",
       "collections": []
     },
@@ -11198,6 +11833,53 @@
       ]
     },
     {
+      "title": "Masters of the Universe",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 7.201,
+      "streaming": [
+        "Prime Video"
+      ],
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Nicholas Galitzine",
+        "Camila Mendes",
+        "Idris Elba",
+        "Jared Leto",
+        "Alison Brie",
+        "Jóhannes Haukur Jóhannesson",
+        "Jon Xue Zhang",
+        "James Purefoy",
+        "Sam C. Wilson"
+      ],
+      "directors": [
+        "Travis Knight"
+      ],
+      "writers": [
+        "Chris Butler",
+        "Aaron Nee",
+        "Adam Nee",
+        "David Callaham"
+      ],
+      "composer": null,
+      "duration": "141 min",
+      "plot": "After being separated for 15 years, the Sword of Power leads Prince Adam back to Eternia, where he discovers his home shattered under the fiendish rule of Skeletor. To save his family and his world, Adam must join forces with his closest allies, Teela and Duncan/Man-At-Arms, and embrace his true destiny as He-Man — the most powerful man in the universe.",
+      "fsk": 12,
+      "year": "2026",
+      "watched": false,
+      "watchingNow": true,
+      "status": "watching",
+      "bookmarked": true,
+      "image": "https://image.tmdb.org/t/p/w780/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Masters of the Universe (2026).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
       "title": "Mayday",
       "rating": 0.0,
       "hasRating": true,
@@ -13099,35 +13781,41 @@
       "title": "One Night Only",
       "rating": 0.0,
       "hasRating": true,
-      "onlineRating": null,
-      "streaming": [],
+      "onlineRating": 6.806,
+      "streaming": [
+        "Kino"
+      ],
       "genres": [
         "Comedy",
-        "Drama",
         "Romance"
       ],
       "actors": [
         "Monica Barbaro",
         "Callum Turner",
-        "Maya Hawke"
+        "Maya Hawke",
+        "King Princess",
+        "Molly Ringwald",
+        "LeVar Burton",
+        "Charlie Gillespie",
+        "Quintessa Swindell",
+        "Mateo Ray Garcia"
       ],
       "directors": [
         "Will Gluck"
       ],
       "writers": [
-        "Travis Braun",
-        "Will Gluck"
+        "Travis Braun"
       ],
       "composer": null,
-      "duration": "N/A",
-      "plot": "Two New Yorkers search for love on the one night of the year when sex is legal.",
-      "fsk": null,
+      "duration": "102 min",
+      "plot": "Two love-starved strangers crash into each other on the one night of the year when single people are allowed to have sex.",
+      "fsk": 12,
       "year": "2026",
       "watched": false,
       "watchingNow": false,
       "status": "unwatched",
       "bookmarked": false,
-      "image": "https://m.media-amazon.com/images/M/MV5BMjQ5MmMxMjItNWQ5NC00OGI1LWFjNTYtYjA3NjNmM2EzNmIyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "image": "https://image.tmdb.org/t/p/w780/9LGEqZvzI7Tsosf8srwEY48rZsD.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/One Night Only (2026).md",
       "type": "🎬 Film",
       "collections": []
@@ -13527,6 +14215,101 @@
       "collections": []
     },
     {
+      "title": "Pitch Perfect",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 7.267,
+      "streaming": [
+        "Disney+",
+        "DVD"
+      ],
+      "genres": [
+        "Comedy",
+        "Music",
+        "Romance"
+      ],
+      "actors": [
+        "Anna Kendrick",
+        "Anna Camp",
+        "Brittany Snow",
+        "Skylar Astin",
+        "Rebel Wilson",
+        "Ester Dean",
+        "Hana Mae Lee",
+        "Adam Devine",
+        "Elizabeth Banks",
+        "Christopher Mintz-Plasse",
+        "Ben Platte",
+        "Alexis Knapp",
+        "Utkarsh Ambudkar",
+        "Kelley Jakle",
+        "Shelley Regner"
+      ],
+      "directors": [
+        "Jason Moore"
+      ],
+      "writers": [
+        "Kay Cannon"
+      ],
+      "composer": null,
+      "duration": "112 min",
+      "plot": "College student Beca knows she does not want to be part of a clique, but that's exactly where she finds herself after arriving at her new school. Thrust in among mean gals, nice gals and just plain weird gals, Beca finds that the only thing they have in common is how well they sing together. She takes the women of the group out of their comfort zone of traditional arrangements and into a world of amazing harmonic combinations in a fight to the top of college music competitions.",
+      "fsk": 0,
+      "year": "2012",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/gsFoJk9g8W3zgaipRrrURk7LbiF.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Pitch Perfect (2012).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "Pitch Perfect 2",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 6.841,
+      "streaming": [
+        "Disney+",
+        "DVD"
+      ],
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "actors": [
+        "Anna Kendrick",
+        "Brittany Snow",
+        "Hailee Steinfeld",
+        "Rebel Wilson",
+        "Ester Dean",
+        "Adam Devine",
+        "Skylar Astin",
+        "Hana Mae Lee",
+        "Elizabeth Banks"
+      ],
+      "directors": [
+        "Elizabeth Banks"
+      ],
+      "writers": [
+        "Kay Cannon"
+      ],
+      "composer": null,
+      "duration": "115 min",
+      "plot": "The Bellas are back, and they are better than ever. After being humiliated in front of none other than the President of the United States of America, the Bellas are taken out of the Aca-Circuit. In order to clear their name, and regain their status, the Bellas take on a seemingly impossible task: winning an international competition no American team has ever won. In order to accomplish this monumental task, they need to strengthen the bonds of friendship and sisterhood and blow away the competition with their amazing aca-magic! With all new friends and old rivals tagging along for the trip, the Bellas can hopefully accomplish their dreams.",
+      "fsk": 6,
+      "year": "2015",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/fQaEGzFmvTYu3G641WV0Tg9auAt.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Pitch Perfect 2 (2015).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
       "title": "Plus One",
       "rating": 0.0,
       "hasRating": true,
@@ -13607,6 +14390,45 @@
       "bookmarked": false,
       "image": "https://image.tmdb.org/t/p/w780/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Poor Things (2023).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "Pretty Babies",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 5.0,
+      "streaming": [],
+      "genres": [
+        "Drama"
+      ],
+      "actors": [
+        "Ashley Benson",
+        "Emily Alyn Lind",
+        "Madelaine Petsch",
+        "Sadie Stanley",
+        "Elias Kacavas",
+        "DeVaughn Nixon",
+        "Wyatt Yang",
+        "Simon Roszak"
+      ],
+      "directors": [
+        "Tyler-Marie Evans"
+      ],
+      "writers": [
+        "Tyler-Marie Evans"
+      ],
+      "composer": null,
+      "duration": "92 min",
+      "plot": "Two teenage girls run away to Hollywood, chasing stardom, but their dreams lead them into prostitution, trapping them in the dark underbelly of the sex work industry as they travel from Texas to California.",
+      "fsk": null,
+      "year": "2026",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/1r00PPDpmINUefE55XoyC8uYm9o.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Pretty Babies (2026).md",
       "type": "🎬 Film",
       "collections": []
     },
@@ -13732,7 +14554,7 @@
     },
     {
       "title": "Pulp Fiction",
-      "rating": 8.0,
+      "rating": 7.5,
       "hasRating": true,
       "onlineRating": 8.481,
       "streaming": [
@@ -14287,6 +15109,48 @@
       "collections": []
     },
     {
+      "title": "Sacrifice",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 4.917,
+      "streaming": [],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Action"
+      ],
+      "actors": [
+        "Chris Evans",
+        "Anya Taylor-Joy",
+        "Vincent Cassel",
+        "Salma Hayek Pinault",
+        "John Malkovich",
+        "Charlie xcx",
+        "Yung Lean",
+        "Sam Richardson",
+        "Jade Croot"
+      ],
+      "directors": [
+        "Romain Gavras"
+      ],
+      "writers": [
+        "Will Arbery"
+      ],
+      "composer": null,
+      "duration": "103 min",
+      "plot": "At an elite fundraising gala, celebrities and socialites find themselves in danger when armed activists storm the venue in pursuit of a legendary relic that could unlock supernatural powers.",
+      "fsk": 12,
+      "year": "2026",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/o4iceiahzncK2yMnG6lnb4JSheq.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Sacrifice (2026).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
       "title": "Schindler's List",
       "rating": 0.0,
       "hasRating": true,
@@ -14650,6 +15514,103 @@
         {
           "title": "DC Comics Collection",
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/DC Comics Collection.md"
+        }
+      ]
+    },
+    {
+      "title": "Sherlock Holmes",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 7.223,
+      "streaming": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery"
+      ],
+      "actors": [
+        "Robert Downey Jr.",
+        "Jude Law",
+        "Rachel McAdams",
+        "Mark Strong",
+        "Eddie Marsan",
+        "Robert Maillet",
+        "Geraldine James",
+        "Kelly Reilly",
+        "William Houston"
+      ],
+      "directors": [
+        "Guy Ritchie"
+      ],
+      "writers": [
+        "Anthony Peckham",
+        "Michael Robert Johnson",
+        "Simon Kinberg"
+      ],
+      "composer": null,
+      "duration": "129 min",
+      "plot": "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
+      "fsk": 12,
+      "year": "2009",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/momkKuWburNTqKBF6ez7rvhYVhE.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Sherlock Holmes (2009).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Sherlock Holmes Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Sherlock Holmes Collection.md"
+        }
+      ]
+    },
+    {
+      "title": "Sherlock Holmes: Spiel im Schatten",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 7.145,
+      "streaming": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery"
+      ],
+      "actors": [
+        "Robert Downey Jr.",
+        "Jude Law",
+        "Noomi Rapace",
+        "Jared Harris",
+        "Rachel McAdams",
+        "Eddie Marsan",
+        "Kelly Reilly",
+        "Stephen Fry",
+        "Paul Anderson"
+      ],
+      "directors": [
+        "Guy Ritchie"
+      ],
+      "writers": [
+        "Kieran Mulroney",
+        "Michele Mulroney"
+      ],
+      "composer": null,
+      "duration": "129 min",
+      "plot": "There is a new criminal mastermind at large (Professor Moriarty) and not only is he Holmes’ intellectual equal, but his capacity for evil and lack of conscience may give him an advantage over the detective.",
+      "fsk": 12,
+      "year": "2011",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/2HsHurlnTOyU6yUS14gY6BQCyRs.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Sherlock Holmes - A Game of Shadows (2011).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Sherlock Holmes Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Sherlock Holmes Collection.md"
         }
       ]
     },
@@ -15112,6 +16073,174 @@
         {
           "title": "James Bond Collection",
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/James Bond Collection.md"
+        }
+      ]
+    },
+    {
+      "title": "Spider-Man: Far From Home",
+      "rating": 6.5,
+      "hasRating": true,
+      "onlineRating": 7.394,
+      "streaming": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Tom Holland",
+        "Jake Gyllenhaal",
+        "Samuel L. Jackson",
+        "Marisa Tomei",
+        "Jon Favreau",
+        "Zendaya",
+        "Jacob Batalon",
+        "Tony Revolori",
+        "Angourie Rice"
+      ],
+      "directors": [
+        "Jon Watts"
+      ],
+      "writers": [
+        "Erik Sommers"
+      ],
+      "composer": null,
+      "duration": "129 min",
+      "plot": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
+      "fsk": 12,
+      "year": "2019",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Spider-Man - Far From Home (2019).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Marvel Cinematic Universe Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Marvel Cinematic Universe Collection.md"
+        }
+      ]
+    },
+    {
+      "title": "Spider-Man: Homecoming",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 7.332,
+      "streaming": [
+        "Disney+"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Tom Holland",
+        "Michael Keaton",
+        "Robert Downey Jr.",
+        "Marisa Tomei",
+        "Jon Favreau",
+        "Gwyneth Paltrow",
+        "Zendaya",
+        "Donald Glover",
+        "Jacob Batalon",
+        "Laura Harrier",
+        "Tony Revolori",
+        "Bokeem Woodbine",
+        "Tyne Daly",
+        "Abraham Attah",
+        "Hannibal Buress",
+        "The Choice (2016)",
+        "Angourie Rice",
+        "Gary Weeks"
+      ],
+      "directors": [
+        "Jon Watts"
+      ],
+      "writers": [
+        "Jonathan Goldstein",
+        "John Francis Daley",
+        "Jon Watts",
+        "Christopher Ford",
+        "Chris McKenna",
+        "Erik Sommers"
+      ],
+      "composer": null,
+      "duration": "133 min",
+      "plot": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges.",
+      "fsk": 12,
+      "year": "2017",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Spider-Man - Homecoming (2017).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Marvel Cinematic Universe Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Marvel Cinematic Universe Collection.md"
+        }
+      ]
+    },
+    {
+      "title": "Spider-Man: No Way Home",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 7.938,
+      "streaming": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Tom Holland",
+        "Zendaya",
+        "Benedict Cumberbatch",
+        "Jacob Batalon",
+        "Jon Favreau",
+        "Jamie Foxx",
+        "Willem Dafoe",
+        "Alfred Molina",
+        "Benedict Wong",
+        "Tony Revolori",
+        "Marisa Tomei",
+        "Andrew Garfield",
+        "Tobey Maguire",
+        "Angourie Rice",
+        "Hannibal Buress",
+        "Martin Starr",
+        "J.K. Simmons",
+        "Rhys Ifans",
+        "Charlie Cox"
+      ],
+      "directors": [
+        "Jon Watts"
+      ],
+      "writers": [
+        "Chris McKenna",
+        "Erik Sommers"
+      ],
+      "composer": null,
+      "duration": "148 min",
+      "plot": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
+      "fsk": 12,
+      "year": "2021",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Spider-Man - No Way Home (2021).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Marvel Cinematic Universe Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Marvel Cinematic Universe Collection.md"
         }
       ]
     },
@@ -15715,7 +16844,12 @@
       "image": "https://image.tmdb.org/t/p/w780/aUSQtKgQ0GNKJzXXJ6fY0auadjo.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Star Wars - Starfighter (2027).md",
       "type": "🎬 Film",
-      "collections": []
+      "collections": [
+        {
+          "title": "Star Wars Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Star Wars Collection.md"
+        }
+      ]
     },
     {
       "title": "Star Wars: The Mandalorian and Grogu",
@@ -15944,6 +17078,55 @@
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Superbad (2007).md",
       "type": "🎬 Film",
       "collections": []
+    },
+    {
+      "title": "Supergirl",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 6.746,
+      "streaming": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Milly Alcock",
+        "Eve Ridley",
+        "Matthias Schoenaerts",
+        "Jason Momoa",
+        "David Krumholtz",
+        "Emily Beecham",
+        "David Corenswet",
+        "Kadiff Kirwan",
+        "Thalissa Teixeira"
+      ],
+      "directors": [
+        "Craig Gillespie"
+      ],
+      "writers": [
+        "Ana Nogueira",
+        "Jerry Siegel",
+        "Joe Shuster"
+      ],
+      "composer": null,
+      "duration": "108 min",
+      "plot": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice.",
+      "fsk": 12,
+      "year": "2026",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/1QCWdqzTfh2x9UylVpspIU6QTuM.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Supergirl (2026).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "DC Comics Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/DC Comics Collection.md"
+        }
+      ]
     },
     {
       "title": "Sweet Girl",
@@ -16177,7 +17360,17 @@
       "actors": [
         "Ben Affleck",
         "Anna Kendrick",
-        "J.K. Simmons"
+        "J.K. Simmons",
+        "Jon Bernthal",
+        "Jeffrey Tambor",
+        "Cynthia Addai-Robinson",
+        "John Lithgow",
+        "Jean Smart",
+        "Andy Umberger",
+        "Alison Wright",
+        "Jason Davis",
+        "Robert C. Treveiler",
+        "Seth Lee"
       ],
       "directors": [
         "Gavin O'Connor"
@@ -16416,6 +17609,108 @@
       "collections": []
     },
     {
+      "title": "The Amazing Spider-Man",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 6.747,
+      "streaming": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Andrew Garfield",
+        "Emma Stone",
+        "Rhys Ifans",
+        "Denis Leary",
+        "Martin Sheen",
+        "Sally Field",
+        "Irrfan Khan",
+        "Campbell Scott",
+        "Embeth Davidtz",
+        "Skyler Gisondo",
+        "Zoey Deutch"
+      ],
+      "directors": [
+        "Marc Webb"
+      ],
+      "writers": [
+        "James Vanderbilt",
+        "Alvin Sargent",
+        "Steve Kloves"
+      ],
+      "composer": null,
+      "duration": "136 min",
+      "plot": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
+      "fsk": 12,
+      "year": "2012",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/jexoNYnPd6vVrmygwF6QZmWPFdu.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Amazing Spider-Man (2012).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Marvel Cinematic Universe Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Marvel Cinematic Universe Collection.md"
+        }
+      ]
+    },
+    {
+      "title": "The Amazing Spider-Man 2: Rise of Electro",
+      "rating": 6.5,
+      "hasRating": true,
+      "onlineRating": 6.552,
+      "streaming": [
+        "Magenta TV+"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Andrew Garfield",
+        "Emma Stone",
+        "Jamie Foxx",
+        "Dane DeHaan",
+        "Colm Feore",
+        "Felicity Jones",
+        "Paul Giamatti",
+        "Sally Field",
+        "Embeth Davidtz"
+      ],
+      "directors": [
+        "Marc Webb"
+      ],
+      "writers": [
+        "Alex Kurtzman",
+        "Jeff Pinkner",
+        "Roberto Orci"
+      ],
+      "composer": null,
+      "duration": "141 min",
+      "plot": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen’s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
+      "fsk": 12,
+      "year": "2014",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/dGjoPttcbKR5VWg1jQuNFB247KL.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Amazing Spider-Man 2 (2014).md",
+      "type": "🎬 Film",
+      "collections": [
+        {
+          "title": "Marvel Cinematic Universe Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Marvel Cinematic Universe Collection.md"
+        }
+      ]
+    },
+    {
       "title": "The Batman",
       "rating": 7.5,
       "hasRating": true,
@@ -16473,7 +17768,7 @@
     },
     {
       "title": "The Big Sick",
-      "rating": 0.0,
+      "rating": 7.5,
       "hasRating": true,
       "onlineRating": 7.323,
       "streaming": [
@@ -16507,9 +17802,9 @@
       "plot": "Pakistan-born comedian Kumail Nanjiani and grad student Emily Gardner fall in love but struggle as their cultures clash. When Emily contracts a mysterious illness, Kumail finds himself forced to face her feisty parents, his family's expectations, and his true feelings.",
       "fsk": 6,
       "year": "2017",
-      "watched": false,
+      "watched": true,
       "watchingNow": false,
-      "status": "unwatched",
+      "status": "watched",
       "bookmarked": false,
       "image": "https://image.tmdb.org/t/p/w780/9fJTT8pBxxQsFILJHTtHhdYFr77.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Big Sick (2017).md",
@@ -16649,6 +17944,59 @@
       "bookmarked": false,
       "image": "https://m.media-amazon.com/images/M/MV5BNDExOWIwMDUtODkzYS00Yjg0LThkOTEtMjdjMzQ0NWNjMWU4XkEyXkFqcGc@._V1_SX300.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Colony (2021).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "The Company You Keep - Die Akte Grant",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 6.2,
+      "streaming": [],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "actors": [
+        "Robert Redford",
+        "Shia LaBeouf",
+        "Nick Nolte",
+        "Brendan Gleeson",
+        "Terrence Howard",
+        "Susan Sarandon",
+        "Chris Cooper",
+        "Stanley Tucci",
+        "Julie Christie",
+        "Richard Jenkins",
+        "Anna Kendrick",
+        "Brit Marling",
+        "Sam Elliott",
+        "Stephen Root",
+        "Jackie Evancho",
+        "Keegan Connor Tracy",
+        "Lochlyn Munro",
+        "Matthew Kimbrough",
+        "Gabrielle Rose",
+        "Lucie Guest",
+        "Susan Hogan"
+      ],
+      "directors": [
+        "Robert Redford"
+      ],
+      "writers": [
+        "Lem Dobbs"
+      ],
+      "composer": null,
+      "duration": "121 min",
+      "plot": "A former Weather Underground activist goes on the run from a journalist who discovers his identity.",
+      "fsk": 12,
+      "year": "2012",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/AvAyJbl7d0Gm0GRJlPPW8n4XrdT.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Company You Keep (2012).md",
       "type": "🎬 Film",
       "collections": []
     },
@@ -17062,6 +18410,52 @@
       "bookmarked": false,
       "image": "https://m.media-amazon.com/images/M/MV5BODE2NjE4NjYyMV5BMl5BanBnXkFtZTgwNzk3MjQ0OTE@._V1_SX300.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Edge of Seventeen (2016).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "The Electric State",
+      "rating": 5.5,
+      "hasRating": true,
+      "onlineRating": 6.483,
+      "streaming": [
+        "Netflix"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Millie Bobby Brown",
+        "Chris Pratt",
+        "Ke Huy Quan",
+        "Jason Alexander",
+        "Woody Norman",
+        "Giancarlo Esposito",
+        "Stanley Tucci",
+        "Woody Harrelson",
+        "Anthony Mackie"
+      ],
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "writers": [
+        "Christopher Markus",
+        "Stephen McFeely"
+      ],
+      "composer": null,
+      "duration": "125 min",
+      "plot": "An orphaned teen hits the road with a mysterious robot to find her long-lost brother, teaming up with a smuggler and his wisecracking sidekick.",
+      "fsk": 12,
+      "year": "2025",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/sI2NiMU8o65hmIMY0JI9CjJ0p7f.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Electric State (2025).md",
       "type": "🎬 Film",
       "collections": []
     },
@@ -17870,6 +19264,49 @@
       "bookmarked": false,
       "image": "https://m.media-amazon.com/images/M/MV5BMTUyODk3ODUyMV5BMl5BanBnXkFtZTgwMDQ4NjI0OTE@._V1_SX300.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Hollars (2016).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
+      "title": "The Host",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 6.291,
+      "streaming": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Saoirse Ronan",
+        "Diane Kruger",
+        "Max Irons",
+        "Jake Abel",
+        "William Hurt",
+        "Frances Fisher",
+        "Chandler Canterbury",
+        "Boyd Holbrook",
+        "Stephen Rider"
+      ],
+      "directors": [
+        "Andrew Niccol"
+      ],
+      "writers": [
+        "Andrew Niccol",
+        "Stephenie Meyer"
+      ],
+      "composer": null,
+      "duration": "126 min",
+      "plot": "A parasitic alien soul is injected into the body of Melanie Stryder. Instead of carrying out her race's mission of taking over the Earth, \"Wanda\" (as she comes to be called) forms a bond with her host and sets out to aid other free humans.",
+      "fsk": 12,
+      "year": "2013",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": true,
+      "image": "https://image.tmdb.org/t/p/w780/1mfIZw6WgkCX310eoe0Ys14c3Fi.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Host (2013).md",
       "type": "🎬 Film",
       "collections": []
     },
@@ -18904,7 +20341,7 @@
       "watched": false,
       "watchingNow": false,
       "status": "unwatched",
-      "bookmarked": false,
+      "bookmarked": true,
       "image": "https://image.tmdb.org/t/p/w780/clq4So9spa9cXk3MZy2iMdqkxP2.jpg",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Nice Guys (2016).md",
       "type": "🎬 Film",
@@ -20384,6 +21821,50 @@
       "collections": []
     },
     {
+      "title": "Tramps",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 6.162,
+      "streaming": [
+        "Netflix"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "actors": [
+        "Callum Turner",
+        "Grace Van Patten",
+        "Michal Vondel",
+        "Mike Birbiglia",
+        "Louis Cancelmi",
+        "Margaret Colin",
+        "Mariola Mlekicki",
+        "Rachel Zeiger-Haag",
+        "Dane Martinez"
+      ],
+      "directors": [
+        "Adam Leon"
+      ],
+      "writers": [
+        "Adam Leon"
+      ],
+      "composer": null,
+      "duration": "82 min",
+      "plot": "A young man and woman find love in an unlikely place while carrying out a shady deal.",
+      "fsk": 6,
+      "year": "2016",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/baXRDIafCF0qVkpySLpQp8bQMEv.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Tramps (2016).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
       "title": "Trap: No Way Out",
       "rating": 5.0,
       "hasRating": true,
@@ -20507,6 +21988,47 @@
       "collections": []
     },
     {
+      "title": "Die 10 Regeln der Liebe",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 6.459,
+      "streaming": [],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "actors": [
+        "Vivica A. Fox",
+        "Morris Chestnut",
+        "Anthony Anderson",
+        "Gabrielle Union",
+        "Wendy Raquel Robinson",
+        "Tamala Jones",
+        "Mo'Nique",
+        "Bobby Brown",
+        "Dondré Whitfield"
+      ],
+      "directors": [
+        "Mark Brown"
+      ],
+      "writers": [
+        "Mark Brown"
+      ],
+      "composer": null,
+      "duration": "90 min",
+      "plot": "Corporate overachiever and all-around fly chick Shanté Smith thinks she's got the goods to keep her slickster boyfriend Keith, from straying—until he discovers a greener pasture, Shanté's archrival, Conny. Scorned, she plans to get her man back by any means necessary.",
+      "fsk": 12,
+      "year": "2001",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/oDWVsSJMXvDeX9KohSOtfqCFD7e.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Two Can Play That Game (2001).md",
+      "type": "🎬 Film",
+      "collections": []
+    },
+    {
       "title": "Two Hands",
       "rating": 0.0,
       "hasRating": true,
@@ -20607,8 +22129,19 @@
         "Mark Wahlberg",
         "Antonio Banderas",
         "Tati Gabrielle",
-        "Rude Pankow",
-        "Sophia Ali"
+        "Sophia Ali",
+        "Steve Waddington",
+        "Pingi Moli",
+        "Tiernan Jones",
+        "Rudy Pankow",
+        "Georgia Goodman",
+        "Diarmaid Murtagh",
+        "Joseph Balderrama",
+        "Serena Posadino",
+        "Alana Boden",
+        "Jonathan Failla",
+        "Anthony Thomas",
+        "Peter Seaton-Clark"
       ],
       "directors": [
         "Ruben Fleischer"
@@ -20782,6 +22315,49 @@
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Marvel Cinematic Universe Collection.md"
         }
       ]
+    },
+    {
+      "title": "Verity",
+      "rating": 0.0,
+      "hasRating": true,
+      "onlineRating": 0.0,
+      "streaming": [
+        "Prime Video"
+      ],
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "actors": [
+        "Dakota Johnson",
+        "Anne Hathaway",
+        "Josh Hartnett",
+        "Ismael Cruz Cordova",
+        "Brady Wagner",
+        "Irina Dvorovenko",
+        "K.K. Moggie",
+        "Michael Abbott Jr.",
+        "Alex Cooper"
+      ],
+      "directors": [
+        "Michael Showalter"
+      ],
+      "writers": [
+        "Nick Antosca"
+      ],
+      "composer": null,
+      "duration": "0",
+      "plot": "Lowen Ashleigh gets hired by Jeremy Crawford to ghostwrite novels for his bestselling author wife Verity, who's unable to finish after an accident. Lowen uncovers Verity's disturbing truths while residing at the Crawfords' home to work.",
+      "fsk": null,
+      "year": "2026",
+      "watched": false,
+      "watchingNow": false,
+      "status": "unwatched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/dGSsPovyUW5XVekXcy7F2GyhTEh.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Verity (2026).md",
+      "type": "🎬 Film",
+      "collections": []
     },
     {
       "title": "Voicemails for Isabelle",
@@ -23742,6 +25318,44 @@
       ]
     },
     {
+      "title": "Friendzoned",
+      "rating": 6.0,
+      "hasRating": true,
+      "onlineRating": 6.5,
+      "streaming": [
+        "Tubi"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "actors": [
+        "Michael Brockmann",
+        "Claire Rice",
+        "Charlotte Galbreath",
+        "Max Marshall",
+        "Andrew Judge"
+      ],
+      "directors": [],
+      "writers": [
+        "Michael Brockmann",
+        "Wyatt Gallitz"
+      ],
+      "composer": null,
+      "duration": "45 min",
+      "plot": "Mikey loves Claire. Claire loves Mikey… as a friend. He's the guy who’d walk over a bed of rusty nails for a woman who’d never share a bed with him.",
+      "fsk": 6,
+      "year": "2024",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/7xAF9gg6y1zu5u1OZTMoyyODCbx.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/Friendzoned (2024).md",
+      "type": "📺 Serie",
+      "collections": []
+    },
+    {
       "title": "Game of Thrones",
       "rating": 9.5,
       "hasRating": true,
@@ -23774,7 +25388,8 @@
         "Aiden Gillen",
         "Isaac Hempstead",
         "Rory McCann",
-        "Jerome Flynn"
+        "Jerome Flynn",
+        "Eve Harlow"
       ],
       "directors": [],
       "writers": [
@@ -25427,6 +27042,44 @@
       "collections": []
     },
     {
+      "title": "Maxton Hall - Die Welt zwischen uns",
+      "rating": 7.0,
+      "hasRating": true,
+      "onlineRating": 8.272,
+      "streaming": [
+        "Prime Video"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "actors": [
+        "Damian Hardung",
+        "Harriet Herbig-Matten",
+        "Sonja Weißer",
+        "Fedja van Huêt",
+        "Ben Felipe",
+        "Runa Greiner",
+        "Hyun Wanner",
+        "Martin Neuhaus",
+        "Andrea Guo"
+      ],
+      "directors": [],
+      "writers": [],
+      "composer": null,
+      "duration": "51 min",
+      "plot": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "fsk": 16,
+      "year": "2024",
+      "watched": false,
+      "watchingNow": true,
+      "status": "watching",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/Maxton Hall - Die Welt zwischen uns (2024).md",
+      "type": "📺 Serie",
+      "collections": []
+    },
+    {
       "title": "Mayfair Witches",
       "rating": 6.0,
       "hasRating": true,
@@ -25478,7 +27131,7 @@
     },
     {
       "title": "Mindhunter",
-      "rating": 8.0,
+      "rating": 7.75,
       "hasRating": true,
       "onlineRating": 8.6,
       "streaming": [
@@ -27270,6 +28923,54 @@
       "collections": []
     },
     {
+      "title": "Sherlock",
+      "rating": 8.5,
+      "hasRating": true,
+      "onlineRating": 8.5,
+      "streaming": [
+        "Disney+"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "actors": [
+        "Benedict Cumberbatch",
+        "Martin Freeman",
+        "Uma Stubbs",
+        "Rupert Graves",
+        "Louise Brealey",
+        "Mark Gatiss",
+        "Andrew Scott",
+        "Amanda Abbington",
+        "Jonathan Aris"
+      ],
+      "directors": [],
+      "writers": [
+        "Mark Gatiss",
+        "Steven Moffat"
+      ],
+      "composer": null,
+      "duration": "90 min",
+      "plot": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London.",
+      "fsk": 12,
+      "year": "2010",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/Sherlock (2010).md",
+      "type": "📺 Serie",
+      "collections": [
+        {
+          "title": "Sherlock Holmes Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Sherlock Holmes Collection.md"
+        }
+      ]
+    },
+    {
       "title": "Shrinking",
       "rating": 8.0,
       "hasRating": true,
@@ -29051,6 +30752,52 @@
       "collections": []
     },
     {
+      "title": "The Night Agent",
+      "rating": 7.5,
+      "hasRating": true,
+      "onlineRating": 7.699,
+      "streaming": [
+        "Netflix"
+      ],
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Mystery"
+      ],
+      "actors": [
+        "Gabriel Basso",
+        "Fola Evans-Akingbola",
+        "Louis Herthum",
+        "Genesis Rodriguez",
+        "Albert Jones",
+        "Luciane Buchanan",
+        "Amanda Warren",
+        "Ward Horton",
+        "Sarah Desjardins",
+        "Eve Harlow",
+        "D.B. Woodside",
+        "Ben Cotton",
+        "Richard Harmon"
+      ],
+      "directors": [],
+      "writers": [
+        "Shawn Ryan"
+      ],
+      "composer": null,
+      "duration": "56 min",
+      "plot": "Brought together by a midnight phone call, an FBI agent and a cybersecurity expert must unravel an ever-growing web of political conspiracies.",
+      "fsk": 16,
+      "year": "2023",
+      "watched": false,
+      "watchingNow": true,
+      "status": "watching",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/The Night Agent (2023).md",
+      "type": "📺 Serie",
+      "collections": []
+    },
+    {
       "title": "The OA",
       "rating": 7.5,
       "hasRating": true,
@@ -29556,6 +31303,54 @@
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/The Rehearsal (2022–).md",
       "type": "📺 Serie",
       "collections": []
+    },
+    {
+      "title": "Atlanta Medical",
+      "rating": 7.5,
+      "hasRating": true,
+      "onlineRating": 8.373,
+      "streaming": [
+        "Netflix"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "actors": [
+        "Matt Czuchry",
+        "Manish Dayal",
+        "Malcolm-Jamal Warner",
+        "Jessica Lucas",
+        "Bruce Greenwood",
+        "Tasso Feldman",
+        "Emily VanCamp",
+        "Jane Leeves",
+        "Shaunette Renée WIlson",
+        "Denitra Isler"
+      ],
+      "directors": [],
+      "writers": [
+        "Roshan Sethi",
+        "Amy Holden Jones",
+        "Hayley Schore"
+      ],
+      "composer": null,
+      "duration": "42 min",
+      "plot": "A tough, brilliant senior resident guides an idealistic young doctor through his first day, pulling back the curtain on what really happens, both good and bad, in modern-day medicine.",
+      "fsk": 12,
+      "year": "2018",
+      "watched": true,
+      "watchingNow": false,
+      "status": "watched",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/2IkYQJlT26yXef2iot7dhRtavSC.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/The Resident (2018).md",
+      "type": "📺 Serie",
+      "collections": [
+        {
+          "title": "Medical Drama Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Medical Drama Collection.md"
+        }
+      ]
     },
     {
       "title": "Sandman",
@@ -30801,6 +32596,52 @@
       "collections": []
     },
     {
+      "title": "Young Sherlock",
+      "rating": 4.0,
+      "hasRating": true,
+      "onlineRating": 7.831,
+      "streaming": [
+        "Prime Video"
+      ],
+      "genres": [
+        "Action & Adventure",
+        "Mystery"
+      ],
+      "actors": [
+        "Hero Fiennes Tiffin",
+        "Dónal Finn",
+        "Zine Tseng",
+        "Natascha McElhone",
+        "Max Irons",
+        "Holly Cattle",
+        "Ravi Aujla",
+        "Purdy Hughes",
+        "Numan Acar"
+      ],
+      "directors": [],
+      "writers": [
+        "Matthew Parkhill"
+      ],
+      "composer": null,
+      "duration": "unknown",
+      "plot": "Sherlock Holmes is a disgraced young man, raw and unfiltered, when he finds himself wrapped up in a murder case that threatens his liberty. His first ever case unravels a globe-trotting conspiracy that changes his life forever.",
+      "fsk": 12,
+      "year": "2026",
+      "watched": false,
+      "watchingNow": true,
+      "status": "watching",
+      "bookmarked": false,
+      "image": "https://image.tmdb.org/t/p/w780/h3s0Cd2JppeWA4UjTuSRauL52P7.jpg",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/Young Sherlock (2026).md",
+      "type": "📺 Serie",
+      "collections": [
+        {
+          "title": "Sherlock Holmes Collection",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Sherlock Holmes Collection.md"
+        }
+      ]
+    },
+    {
       "title": "Your Friends & Neighbors",
       "rating": 7.5,
       "hasRating": true,
@@ -31063,15 +32904,15 @@
     {
       "title": "DC Comics Collection",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/DC Comics Collection.md",
-      "itemCount": 10,
+      "itemCount": 11,
       "images": [
         "https://m.media-amazon.com/images/M/MV5BNTJlNGQ3YmUtMGNjNC00OTE5LWFmYzEtNjJiMDNmZjk0ZjU0XkEyXkFqcGc@._V1_SX300.jpg",
         "https://m.media-amazon.com/images/M/MV5BYmU3MzYzOWEtOTdkZi00YzA1LTliMzQtNDdiZDBjY2FiNmFlXkEyXkFqcGc@._V1_SX300.jpg",
-        "https://image.tmdb.org/t/p/w780/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
-        "https://image.tmdb.org/t/p/w780/sPX89Td70IDDjVr85jdSBb4rWGr.jpg"
+        "https://image.tmdb.org/t/p/w780/1QCWdqzTfh2x9UylVpspIU6QTuM.jpg",
+        "https://image.tmdb.org/t/p/w780/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg"
       ],
-      "rating": 7.5,
-      "ratedCount": 9,
+      "rating": 7.25,
+      "ratedCount": 10,
       "items": [
         {
           "title": "Titans",
@@ -31086,6 +32927,13 @@
           "image": "https://m.media-amazon.com/images/M/MV5BYmU3MzYzOWEtOTdkZi00YzA1LTliMzQtNDdiZDBjY2FiNmFlXkEyXkFqcGc@._V1_SX300.jpg",
           "rating": null,
           "type": "📺 Serie"
+        },
+        {
+          "title": "Supergirl",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Supergirl (2026).md",
+          "image": "https://image.tmdb.org/t/p/w780/1QCWdqzTfh2x9UylVpspIU6QTuM.jpg",
+          "rating": 7.0,
+          "type": "🎬 Film"
         },
         {
           "title": "The Dark Knight Rises",
@@ -31148,15 +32996,15 @@
     {
       "title": "Disney Collection",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Disney Collection.md",
-      "itemCount": 7,
+      "itemCount": 8,
       "images": [
         "https://image.tmdb.org/t/p/w780/mINJaa34MtknCYl5AjtNJzWj8cD.jpg",
         "https://m.media-amazon.com/images/M/MV5BMTg5NzY0MzA2MV5BMl5BanBnXkFtZTYwNDc3NTc2._V1_SX300.jpg",
         "https://m.media-amazon.com/images/M/MV5BMTUzNTc3MTU3M15BMl5BanBnXkFtZTcwMzIxNTc3NA@@._V1_SX300.jpg",
         "https://image.tmdb.org/t/p/w780/itAKcobTYGpYT8Phwjd8c9hleTo.jpg"
       ],
-      "rating": 6.0,
-      "ratedCount": 7,
+      "rating": 6.25,
+      "ratedCount": 8,
       "items": [
         {
           "title": "Die Eiskönigin 2",
@@ -31191,6 +33039,13 @@
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Cars 3 (2017).md",
           "image": "https://m.media-amazon.com/images/M/MV5BMTc0NzU2OTYyN15BMl5BanBnXkFtZTgwMTkwOTg2MTI@._V1_SX300.jpg",
           "rating": 5.5,
+          "type": "🎬 Film"
+        },
+        {
+          "title": "Merida",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Brave (2012).md",
+          "image": "https://image.tmdb.org/t/p/w780/1XAuDtMWpL0sYSFK0R6EZate2Ux.jpg",
+          "rating": 6.5,
           "type": "🎬 Film"
         },
         {
@@ -31992,15 +33847,15 @@
     {
       "title": "Marvel Cinematic Universe Collection",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Marvel Cinematic Universe Collection.md",
-      "itemCount": 16,
+      "itemCount": 21,
       "images": [
         "https://image.tmdb.org/t/p/w780/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
         "https://m.media-amazon.com/images/M/MV5BNDAzNmYwZjgtNDc3YS00ZDMyLTk0MjktMTg4MGNmNGU3MjlhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNGY3N2ZhYmMtYTlmYi00ZWIzLWJiZWMtMjgxMjljYTk3MDAwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOTJhOTMxMmItZmE0Ny00MDc3LWEzOGEtOGFkMzY4MWYyZDQ0XkEyXkFqcGc@._V1_SX300.jpg"
+        "https://image.tmdb.org/t/p/w780/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+        "https://image.tmdb.org/t/p/w780/dGjoPttcbKR5VWg1jQuNFB247KL.jpg"
       ],
-      "rating": 6.75,
-      "ratedCount": 16,
+      "rating": 7.0,
+      "ratedCount": 21,
       "items": [
         {
           "title": "Marvel's Daredevil",
@@ -32017,9 +33872,30 @@
           "type": "📺 Serie"
         },
         {
+          "title": "Spider-Man: No Way Home",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Spider-Man - No Way Home (2021).md",
+          "image": "https://image.tmdb.org/t/p/w780/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+          "rating": 7.0,
+          "type": "🎬 Film"
+        },
+        {
+          "title": "The Amazing Spider-Man 2: Rise of Electro",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Amazing Spider-Man 2 (2014).md",
+          "image": "https://image.tmdb.org/t/p/w780/dGjoPttcbKR5VWg1jQuNFB247KL.jpg",
+          "rating": 6.5,
+          "type": "🎬 Film"
+        },
+        {
           "title": "Deadpool 2",
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Deadpool 2 (2018).md",
           "image": "https://m.media-amazon.com/images/M/MV5BNGY3N2ZhYmMtYTlmYi00ZWIzLWJiZWMtMjgxMjljYTk3MDAwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+          "rating": 7.0,
+          "type": "🎬 Film"
+        },
+        {
+          "title": "The Amazing Spider-Man",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/The Amazing Spider-Man (2012).md",
+          "image": "https://image.tmdb.org/t/p/w780/jexoNYnPd6vVrmygwF6QZmWPFdu.jpg",
           "rating": 7.0,
           "type": "🎬 Film"
         },
@@ -32073,6 +33949,13 @@
           "type": "🎬 Film"
         },
         {
+          "title": "Spider-Man: Homecoming",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Spider-Man - Homecoming (2017).md",
+          "image": "https://image.tmdb.org/t/p/w780/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+          "rating": 7.0,
+          "type": "🎬 Film"
+        },
+        {
           "title": "Thunderbolts*",
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Thunderbolts (2025).md",
           "image": "https://m.media-amazon.com/images/M/MV5BYWE2NmNmYTItZGY0ZC00MmY2LTk1NDAtMGUyMGEzMjcxNWM0XkEyXkFqcGc@._V1_SX300.jpg",
@@ -32111,6 +33994,13 @@
           "title": "Venom",
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Venom (2018).md",
           "image": "https://m.media-amazon.com/images/M/MV5BNTYwMDg5MDItNjhmZi00NmVmLThjNWItMmNkMjVkMWRhNzI2XkEyXkFqcGc@._V1_SX300.jpg",
+          "rating": 6.5,
+          "type": "🎬 Film"
+        },
+        {
+          "title": "Spider-Man: Far From Home",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Spider-Man - Far From Home (2019).md",
+          "image": "https://image.tmdb.org/t/p/w780/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
           "rating": 6.5,
           "type": "🎬 Film"
         }
@@ -32173,14 +34063,15 @@
     {
       "title": "Medical Drama Collection",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Medical Drama Collection.md",
-      "itemCount": 3,
+      "itemCount": 4,
       "images": [
         "https://m.media-amazon.com/images/M/MV5BZjQ0Zjc5MWUtNTAxNS00Y2Q0LTgwY2EtNGU2NDFhYzkzZDcwXkEyXkFqcGc@._V1_SX300.jpg",
         "https://m.media-amazon.com/images/M/MV5BZjY0ZWNkNjMtYzdkOC00MmM4LThjYzUtN2UyZWMxODk0ZjhiXkEyXkFqcGc@._V1_SX300.jpg",
+        "https://image.tmdb.org/t/p/w780/2IkYQJlT26yXef2iot7dhRtavSC.jpg",
         "https://m.media-amazon.com/images/M/MV5BY2NhZDM0NDctYTNhOC00ZjkzLThhOGMtZDRiMTU0Y2ZkNDAyXkEyXkFqcGc@._V1_SX300.jpg"
       ],
-      "rating": 7.0,
-      "ratedCount": 1,
+      "rating": 7.25,
+      "ratedCount": 2,
       "items": [
         {
           "title": "New Amsterdam",
@@ -32194,6 +34085,13 @@
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/The Good Doctor (2017–2024).md",
           "image": "https://m.media-amazon.com/images/M/MV5BZjY0ZWNkNjMtYzdkOC00MmM4LThjYzUtN2UyZWMxODk0ZjhiXkEyXkFqcGc@._V1_SX300.jpg",
           "rating": null,
+          "type": "📺 Serie"
+        },
+        {
+          "title": "Atlanta Medical",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/The Resident (2018).md",
+          "image": "https://image.tmdb.org/t/p/w780/2IkYQJlT26yXef2iot7dhRtavSC.jpg",
+          "rating": 7.5,
           "type": "📺 Serie"
         },
         {
@@ -32355,7 +34253,7 @@
         "https://m.media-amazon.com/images/M/MV5BYTk4NDA4MGMtNjliOC00MjExLWI1YzctOTc4NWIxM2I1YjM5XkEyXkFqcGc@._V1_SX300.jpg",
         "https://m.media-amazon.com/images/M/MV5BZGY2OTcxYWItZDgxNi00Y2E1LTk0YTgtZDcwZjZkNzU4OTJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"
       ],
-      "rating": 7.75,
+      "rating": 7.625,
       "ratedCount": 4,
       "items": [
         {
@@ -32376,7 +34274,7 @@
           "title": "Mindhunter",
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/Mindhunter (2017–2019).md",
           "image": "https://m.media-amazon.com/images/M/MV5BYTk4NDA4MGMtNjliOC00MjExLWI1YzctOTc4NWIxM2I1YjM5XkEyXkFqcGc@._V1_SX300.jpg",
-          "rating": 8.0,
+          "rating": 7.75,
           "type": "📺 Serie"
         },
         {
@@ -32390,6 +34288,70 @@
           "title": "Extremely Wicked, Shockingly Evil and Vile",
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Extremely Wicked Shockingly Evil and Vile (2019).md",
           "image": "https://m.media-amazon.com/images/M/MV5BZDgyMjM4ZmYtYTcyZi00YzhhLTkwNzgtMTVhYTdmNjkxMzIzXkEyXkFqcGc@._V1_SX300.jpg",
+          "rating": 7.0,
+          "type": "🎬 Film"
+        }
+      ]
+    },
+    {
+      "title": "Sherlock Holmes Collection",
+      "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Sherlock Holmes Collection.md",
+      "itemCount": 7,
+      "images": [
+        "https://image.tmdb.org/t/p/w780/h3s0Cd2JppeWA4UjTuSRauL52P7.jpg",
+        "https://image.tmdb.org/t/p/w780/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+        "https://image.tmdb.org/t/p/w780/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
+        "https://image.tmdb.org/t/p/w780/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg"
+      ],
+      "rating": 7.0,
+      "ratedCount": 4,
+      "items": [
+        {
+          "title": "Young Sherlock",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/Young Sherlock (2026).md",
+          "image": "https://image.tmdb.org/t/p/w780/h3s0Cd2JppeWA4UjTuSRauL52P7.jpg",
+          "rating": null,
+          "type": "📺 Serie"
+        },
+        {
+          "title": "Sherlock",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Serien/Sherlock (2010).md",
+          "image": "https://image.tmdb.org/t/p/w780/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+          "rating": 8.5,
+          "type": "📺 Serie"
+        },
+        {
+          "title": "Enola Holmes 3",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Enola Holmes 3 (2026).md",
+          "image": "https://image.tmdb.org/t/p/w780/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
+          "rating": null,
+          "type": "🎬 Film"
+        },
+        {
+          "title": "Enola Holmes 2",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Enola Holmes 2 (2022).md",
+          "image": "https://image.tmdb.org/t/p/w780/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg",
+          "rating": null,
+          "type": "🎬 Film"
+        },
+        {
+          "title": "Sherlock Holmes",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Sherlock Holmes (2009).md",
+          "image": "https://image.tmdb.org/t/p/w780/momkKuWburNTqKBF6ez7rvhYVhE.jpg",
+          "rating": 7.0,
+          "type": "🎬 Film"
+        },
+        {
+          "title": "Enola Holmes",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Enola Holmes (2020).md",
+          "image": "https://image.tmdb.org/t/p/w780/riYInlsq2kf1AWoGm80JQW5dLKp.jpg",
+          "rating": 5.5,
+          "type": "🎬 Film"
+        },
+        {
+          "title": "Sherlock Holmes: Spiel im Schatten",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Sherlock Holmes - A Game of Shadows (2011).md",
+          "image": "https://image.tmdb.org/t/p/w780/2HsHurlnTOyU6yUS14gY6BQCyRs.jpg",
           "rating": 7.0,
           "type": "🎬 Film"
         }
@@ -32483,7 +34445,7 @@
     {
       "title": "Star Wars Collection",
       "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Collections/Star Wars Collection.md",
-      "itemCount": 18,
+      "itemCount": 19,
       "images": [
         "https://m.media-amazon.com/images/M/MV5BY2JlY2NkOWItYjAyZS00Yzc5LWE4ZWEtMGY2NzBlZDkzNjYzXkEyXkFqcGc@._V1_SX300.jpg",
         "https://m.media-amazon.com/images/M/MV5BNGI2MTJjMjUtMTJhOC00YTY2LTg1NjUtMTdmMjg4YTk2YjM5XkEyXkFqcGc@._V1_SX300.jpg",
@@ -32617,6 +34579,13 @@
           "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Star Wars - Episode VII - The Force Awakens (2015).md",
           "image": "https://m.media-amazon.com/images/M/MV5BOTAzODEzNDAzMl5BMl5BanBnXkFtZTgwMDU1MTgzNzE@._V1_SX300.jpg",
           "rating": 6.0,
+          "type": "🎬 Film"
+        },
+        {
+          "title": "Star Wars: Starfighter",
+          "path": "05 Wiki (dauerhaftes Wissen, eigene Erkenntnisse)/Media/Filme/Star Wars - Starfighter (2027).md",
+          "image": "https://image.tmdb.org/t/p/w780/aUSQtKgQ0GNKJzXXJ6fY0auadjo.jpg",
+          "rating": null,
           "type": "🎬 Film"
         }
       ]
@@ -32796,8 +34765,10 @@
     "Alicia Vikander": "https://image.tmdb.org/t/p/w500/9pmHTbXeRxUF51jJKthmHI49u9z.jpg",
     "Hound": "https://i.scdn.co/image/ab67616d00001e02d034de9436b15e706e52a4f8",
     "Dilla": "https://i.scdn.co/image/ab67616d00001e02fa830b43aa43aa34b512a733",
+    "Tom Cruise": "https://image.tmdb.org/t/p/w500/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg",
     "Mila Kunis": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/23ef2fd9-ad7e-43b6-bb3b-c4eef83638f6.jpg",
     "PRIZILLA": "https://i.scdn.co/image/ab6761610000e5ebb183e9ca67337b26a47b487a",
+    "Zoe Kazan": "https://image.tmdb.org/t/p/w500/rCJxFVtkyNUVTVCWYd6chx2Q19g.jpg",
     "Kiernan Shipka": "https://imageio.forbes.com/specials-images/imageserve/67282f3d352b267cafe67cc1/0x0.jpg?format=jpg&crop=1293,1293,x305,y14,safe&height=416&width=416&fit=bounds",
     "Zooey Deschanel": "https://image.tmdb.org/t/p/w500/30KQyjsXfrdm4Dcori7bDFTg9Le.jpg",
     "Jon Hamm": "https://goldenglobes.com/wp-content/uploads/2023/12/Jon-Hamm-Photo.jpg?w=600?w=600",
@@ -32807,7 +34778,6 @@
     "Jake Gyllenhaal": "https://media.themoviedb.org/t/p/w500/rJdYHYNhlcOBwbPvDZVvt1xw7bi.jpg",
     "Jolle": "https://i.scdn.co/image/ab6761610000e5eb155d2a6df7905a826edbe39d",
     "Duan Wasi": "https://i.scdn.co/image/ab6761610000e5ebb86d826eb9fa65ed2e21955f",
-    "Charlotte Mellahn - Visa Vie": "https://content.promiflash.de/article-images/square600/visa-vie-laechelt-2.jpg",
     "Cosima Kiby": "https://i.scdn.co/image/ab676161000051744666d7230a84220f2bd19884",
     "Ryan Gosling": "https://cdn.artphotolimited.com/images/5a09bb8dcfe9056714cea41c/1000x1000/ryan-gosling.jpg",
     "MIK": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEPH6sFqHBGcu73QSDyajRImq7zoWOGwZNA&s",
@@ -32875,6 +34845,7 @@
     "David Ngyah": "https://i.scdn.co/image/ab6761610000e5ebc4cc40a724553bbf02214f75",
     "Baumgart": "https://selectiveartists.com/wp-content/uploads/2025/09/02_Baumgart-c-Laura-May-scaled.jpg",
     "Prince": "https://cdn.artphotolimited.com/images/61a73c0dbd40b81766e77efb/1000x1000/prince-purple-rain-tour.jpg",
+    "Cameron Diaz": "https://image.tmdb.org/t/p/w500/tTpQSKwdLrR6xBGHCqg8VcVQZzH.jpg",
     "Easha": "https://i.scdn.co/image/ab67616d00001e02f8ad5811f3a7f202a49177a1",
     "Billy Milligan": "https://upload.wikimedia.org/wikipedia/ru/7/76/Billy_Milligan_2.jpg",
     "Andy Samberg": "https://de.web.img3.acsta.net/pictures/15/09/21/12/45/077717.jpg",
@@ -32898,10 +34869,12 @@
     "Henry Jamison": "https://i.scdn.co/image/ab6761610000e5ebce253057e9d7eebd06b6414a",
     "Anne Hathaway": "https://i.scdn.co/image/154d4b28360a1ec7c684ee7aacec6e9dba39ca8d",
     "Ludwig Göransson": "https://e1.nmcdn.io/pushkin/wp-content/uploads/2023/08/Ludwig-Goransson-Clean.jpg/v:1-dynamic:1-aspect:1-fit:cover/Ludwig-Goransson-Clean--600.webp",
+    "Claire Rice": "https://media.themoviedb.org/t/p/w600_and_h900_face/2DS6ftH9U1EyeaFphDwhMe74Vca.jpg",
     "Phil Siemers": "https://i.scdn.co/image/ab6761610000517498679f5491f14deeb0ba3955",
     "Joe Lever": "https://i.scdn.co/image/ab67616d0000b2731dd3ed15c07c6d44ad7d67a4",
     "Peter Gabriel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Peter-gabriel-quadriga-rr.jpg/250px-Peter-gabriel-quadriga-rr.jpg",
     "Sophie Koeppen": "https://yt3.googleusercontent.com/bt3Y2NG0eNMGES8JbUxsTUG-0Mr7-uxFkB-QL6Wv6zkezwa9xF1-oPr72if_zr21Ot_yZgTlYw=s900-c-k-c0x00ffffff-no-rj",
+    "Dakota Johnson": "https://cdn.prod.www.spiegel.de/images/3e514831-b0f2-4ccb-b21a-e4334216a9ba_w640_r0.6666666666666666_fpx48_fpy30.jpg",
     "Vianne!": "https://i.scdn.co/image/ab6761610000e5ebe7cdf49e02bb98c39f44f14c",
     "Kyle Allen": "https://assets.mycast.io/actor_images/actor-kyle-allen-344305_large.jpg",
     "Squid the Kid": "https://i.scdn.co/image/ab6761610000e5eb196c8a7fdfa152dc37a26b48",
@@ -32909,6 +34882,7 @@
     "janik elijah": "https://i1.sndcdn.com/avatars-1ZZMzUVLwQrQOTNv-mzwc5Q-t1080x1080.jpg",
     "Josi Miller": "https://i.scdn.co/image/ab67616100005174f9746c0e6f7daf429d393117",
     "Soulogne": "https://i.scdn.co/image/ab6761610000e5ebd76c57573ab177871233d29b",
+    "Christoph Waltz": "https://image.tmdb.org/t/p/original/hrSWzM1IGbj9OfohFPTX0HcLecz.jpg",
     "Alexander Skarsgård": "https://img-s1.onedio.com/id-6985ed41285f6359e551d0bc/rev-0/w-620/f-jpg/s-c99bc42d2d84d246d7127e99e3c388cabb93c7a7.jpg",
     "Lena&Linus": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ_kHkZOY1QGVBLyw8hm4VLDpGmll85qbEVA&s",
     "Hans Zimmer": "https://waldorfmusic.com/wp-content/uploads/2023/01/Hans-Zimmer.png",
@@ -32923,6 +34897,7 @@
     "Owen Cooper": "https://goldenglobes.com/wp-content/uploads/2025/12/Television_22629_260_Adolescence_OwenCooper_JamieMiller_Headshot.jpg?w=500?w=600",
     "Ansel Elgort": "https://image.tmdb.org/t/p/w500/pbU6qz8eudly20UE6u9T7jUXTgT.jpg",
     "Maia Mitchell": "https://de.web.img3.acsta.net/c_310_420/pictures/19/06/12/00/43/5038395.jpg",
+    "Angourie Rice": "https://image.tmdb.org/t/p/w500/iHZzyhvIYW9CSsMSLnxm9FsJohL.jpg",
     "Alyde": "https://i.scdn.co/image/ab6761610000e5ebfa6fc527ead1f94ddb028e5b",
     "BOI EDEN": "https://i.scdn.co/image/ab6761610000e5ebc78799d016a530280f0586b3",
     "Leonie Bartsch": "https://www.forbes.at/files/30%20Under%2030/30-under-30-2023/listmaker/bartschleonie.jpeg",
@@ -32957,6 +34932,7 @@
     "LNA": "https://i.scdn.co/image/ab6761610000e5ebeccec733c181f9b2be33af5a",
     "Abigail Breslin": "https://image.pmgstatic.com/cache/resized/w468/files/images/film/photos/167/640/167640403_jgt3sb.jpg",
     "Rowli": "https://i.scdn.co/image/ab6761610000e5ebaf800450b2348fd69117a8ec",
+    "Drew Barrymore": "https://image.tmdb.org/t/p/original/kv9sX8bzpBPWNsWwRpxdcW35FWo.jpg",
     "James Franco": "https://quadro.burda-forward.de/ctf/60eba7d3-10be-40f4-acbe-f298ad0f895c.345309e8-e082-4fe6-a3aa-b3454d726537.jpeg?im=RegionOfInterestCrop=(480,480),regionOfInterest=(215,169)&hash=31fad4e18a7b6da973a2f36cb7585bec2d21f8b48fc58b1001f0d607cbc53cd2",
     "Jennifer Aniston": "https://quadro.burda-forward.de/ctf/28b2f13b-8b9b-409e-851e-0d00fde92f14.e799a7c9-19fc-446a-959e-14ea454d0e7f.jpg?im=RegionOfInterestCrop=(761,1024),regionOfInterest=(344,370)&hash=f465233bdce307df4f097be008981bb5ddae240f4a49b422174d18051344c640",
     "Christian Bale": "https://hips.hearstapps.com/hmg-prod/images/christian-bale-attends-together-californias-foster-care-news-photo-1751312255.pjpeg?crop=1.00xw:0.667xh;0,0.0363xh&resize=640:*",
@@ -33001,8 +34977,10 @@
     "Daniel Radcliffe": "https://m.media-amazon.com/images/M/MV5BYzVmYjIxMzgtZWU2Ny00MjAyLTk5ZWUtZDEyMTliYjczMmIxXkEyXkFqcGc@._V1_.jpg",
     "Crimson Bloom": "https://i.scdn.co/image/ab6761610000e5eb0d7436d41bca3a40578100f5",
     "First Cream": "https://yt3.googleusercontent.com/ytc/AIdro_nJf9OZgnFON71qzp-tXddjyez54aBcmgYTpWSt9jLXjA=s900-c-k-c0x00ffffff-no-rj",
+    "Stanley Tucci": "https://image.tmdb.org/t/p/w500/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg",
     "Sydney Sweeney": "https://assets.glamour.de/photos/670f8f52258a749e95672bf1/2:3/w_600,h_900,c_limit/161024-Sydney-Sweeney-neue-Rolle-Aufmacher.jpg",
     "Natalie Portman": "https://freight.cargo.site/t/original/i/1829b7083b9b05ecd6f9297040edfc58e66fe72eeecaf948231942509f30494c/MS_Portman_Natalie_CloseUp.jpg",
+    "Ben Affleck": "https://image.tmdb.org/t/p/w500/aTcqu8cI4wMohU17xTdqmXKTGrw.jpg",
     "Abby Elliott": "https://upload.wikimedia.org/wikipedia/commons/6/65/Abby_Elliott.webp?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
     "Malina Pauli Weissman": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Malina_Weissman_at_the_2024_Toronto_International_Film_Festival_%28cropped2%29.jpg/1280px-Malina_Weissman_at_the_2024_Toronto_International_Film_Festival_%28cropped2%29.jpg",
     "Skywalker Hughes": "https://image.tmdb.org/t/p/w500/odWo2m7Xdcnw3WdxsZfvRBqbmY.jpg",
@@ -33029,10 +35007,12 @@
     "Hayes & Y": "https://i.scdn.co/image/ab6761610000e5ebe3012035be093ee0e9211f06",
     "Madison Iseman": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMEkBg2ZX-55HkU-or0x5Bv6Gll8RCFuGVbQvWj3vnXw&s",
     "Lucy Hale": "https://www.smiletrain.org/sites/default/files/styles/5_4__720x576/public/2021-02/lucy-hale.jpg?itok=iSYwQgE1",
+    "Adam Sandler": "https://image.tmdb.org/t/p/original/gLkLCsQdwDDPabRhKPB25nGtKwS.jpg",
     "Mark Strong": "https://de.web.img3.acsta.net/pictures/16/02/17/11/05/046830.jpg",
     "Asteria Mars": "https://i.scdn.co/image/ab6761610000f178cf94f2d85bc7111f1ea1fde6",
     "KALK¥L": "https://i.scdn.co/image/ab6761610000e5eb22507249e0fbb92615d04d36",
     "Sasha Lane": "https://de.web.img2.acsta.net/c_310_420/pictures/19/12/03/01/33/0657871.jpg",
+    "Gwyneth Paltrow": "https://image.tmdb.org/t/p/original/9ftTQvCbBdO1qa2dSYDqjy1CYvU.jpg",
     "Scarlett Johansson": "https://static.wikia.nocookie.net/scifi/images/4/4a/Scarlett_Johansson_2012.jpg/revision/latest?cb=20170707151319&path-prefix=de",
     "katyadotcom": "https://i.scdn.co/image/ab6761610000e5ebb3985789b88771511cdb116e",
     "Moglii": "https://i.scdn.co/image/ab6761610000e5eba28e5a1683ba8a6cad846450",
@@ -33059,6 +35039,7 @@
     "Ellie Bamber": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8UTOgxmk3-rkaAPhsMR8goME_p8R5_jqQnrKwAVwQ1yZjLNI-g1XugPkpMZYflnd9NC4unw&s=10",
     "Jessica Barden": "https://de.web.img3.acsta.net/r_1280_720/pictures/19/10/31/00/35/1191857.jpg",
     "KiD RiCK": "https://images.genius.com/fecf3b5a8f18887c5e7ee895d0d6af4b.1000x1000x1.jpg",
+    "Leonardo DiCaprio": "https://image.tmdb.org/t/p/w500/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg",
     "Dews Pegahorn": "https://i.scdn.co/image/ab6761610000e5eb7fd51dcc4ac68eddd13ca233",
     "Michael Herbig": "https://upload.wikimedia.org/wikipedia/commons/3/30/2023-09-28-Michael_Herbig_Deutscher_Fernsehpreis_2023_-0093.jpg",
     "Mark Hamill": "https://image.tmdb.org/t/p/w500/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg",
@@ -33068,6 +35049,7 @@
     "Zac Efron": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Zac_Efron_at_the_Baywatch_Red_Carpet_Premiere_Sydney_Australia.jpg/960px-Zac_Efron_at_the_Baywatch_Red_Carpet_Premiere_Sydney_Australia.jpg",
     "Fibel": "https://cdn-images.dzcdn.net/images/artist/a212eb4ffd0a96dd988817026098625f/1900x1900-000000-80-0-0.jpg",
     "Linn Schütze": "https://cdn.prod.website-files.com/6537cc1bd07677e227e7771c/65f90cfdf88aa3d2d16b2d08_MordaufEx-2-490.webp",
+    "Kumail Nanjiani": "https://bilder.fernsehserien.de/gfx/person_1000/k/kumail-nanjiani-46472-1702886455.jpg",
     "Todd Phillips": "https://de.web.img3.acsta.net/c_310_420/pictures/16/09/07/16/51/188884.jpg",
     "Jesse Eisenberg": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Jesse_Eisenberg-62192_%28cropped%29.jpg/500px-Jesse_Eisenberg-62192_%28cropped%29.jpg",
     "Amanda Seyfried": "https://image.tmdb.org/t/p/w500/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg",
@@ -33075,6 +35057,7 @@
     "Elle Fanning": "https://res.cloudinary.com/dbypkwlyr/images/f_auto,q_auto/c_fill,w_518,h_692,f_auto,q_auto/annabelle/elle-aufmacher/elle-aufmacher.jpg?_i=AA",
     "DANA": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6rlBl3f4LQolEsRWIbp8m8egL0t89YKEX8g&s",
     "Diaana Babnicova": "https://image.tmdb.org/t/p/w500/kWWQWs2EADkytaNnbiyTL0rxlvN.jpg",
+    "Millie Bobby Brown": "https://image.tmdb.org/t/p/w500/kHO7hdNEVuTnQ0OjjrxP1RcAa0e.jpg",
     "Clementine": "https://i.scdn.co/image/ab6761610000e5eb48d36281517fc5a41437c4da",
     "ALLESS.": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8411828d9666d49605fa0778fe",
     "Alvvays": "https://i.scdn.co/image/ab6761610000e5eba24052fe3c780cb8ca6e69c6",
@@ -33087,12 +35070,14 @@
     "Nicolas Winding Refn": "https://static.wikia.nocookie.net/deathstranding/images/5/5c/Nicolas_Winding_Refn.jpg/revision/latest?cb=20190529194529",
     "Arden Jones": "https://i.scdn.co/image/ab6775700000ee855ce9c0f0d47f37e7658b0c34",
     "Tom Misch": "https://i.scdn.co/image/ab6761610000e5ebd13583bc1c845d1fedbe059f",
+    "Harriet Herbig-Matten": "https://assets.glamour.de/photos/6728d7eddff8d5505ec2071c/2:3/w_600,h_900,c_limit/041124-WOTY%20Cover-Story%20Harriet%20Herbig-Matten-Aufmacher.jpg",
     "Zinadelphia": "https://i.scdn.co/image/ab67616d00001e02033345cf4e4dfe4410f5d5c8",
     "NYVE": "https://i.scdn.co/image/ab6761610000e5ebb6d85b74fd07551dd98e2e52",
     "Jon Favreau": "https://images.entertainment.ie/person/tnx7iMVydPQXGOoLsxXl84PXtbA.jpg?w=400&q=high",
     "Drima": "https://i.scdn.co/image/ab6761610000e5eb68e9e018c1270127358ea7b3",
     "Lou Llobell": "https://static.wixstatic.com/media/ea7081_5684d99f58c84573b3e23f3149392326~mv2.jpg/v1/fill/w_640,h_896,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ea7081_5684d99f58c84573b3e23f3149392326~mv2.jpg",
     "Chris Pratt": "https://de.web.img2.acsta.net/pictures/17/05/04/19/55/010131.jpg",
+    "Charlotte Mellahn": "https://content.promiflash.de/article-images/square600/visa-vie-laechelt-2.jpg",
     "Esther Graf": "https://i.scdn.co/image/ab677762000056b8d1f508f9e1d2eba8e4aff990",
     "RABO": "https://i.scdn.co/image/ab6761610000e5ebc72497d1cb797afdb869b6d0",
     "Rose Byrne": "https://image.tmdb.org/t/p/w500/6YauDiiTBwRGC1xnwspPmNvPWUu.jpg",
@@ -33105,6 +35090,7 @@
     "Tom Holland": "https://cdna.artstation.com/p/assets/images/images/063/724/288/large/kaushik-padname-n016-tomholland-artstation.jpg?1686204777",
     "Lawrence Kasdan": "https://www.theatricalrights.com/wp-content/uploads/2017/01/Lawrence-Kasdan-web-crop.jpeg",
     "Keira Knightley": "https://static.wikia.nocookie.net/fdk/images/b/bf/489-Keira_Knightley_2005.jpg/revision/latest?cb=20111130163351&path-prefix=de",
+    "Paul Dano": "https://image.tmdb.org/t/p/w500/gOD5bO0hKnzzJm7sJeGeEJjfBBw.jpg",
     "Daniel Craig": "https://image.tmdb.org/t/p/w500/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg",
     "Rupert Grint": "https://media.themoviedb.org/t/p/w500/q2KZZ0ltTEl7Sf8volNFV1JDEP4.jpg",
     "Ian McShane": "https://www.televisionacademy.com/files/assets_r/containers/assets/bios/ian-mcshane-ap-450x600.jpg/f30ec9f8788c778bf6d2ef44b535a3bb/ian-mcshane-ap-450x600.jpg",
@@ -33158,11 +35144,14 @@
     "Eddie Redmayne": "https://image.tmdb.org/t/p/w500/fSvG7qzoBBnJUmgtIuMgrK3EQPN.jpg",
     "Marlon Hammer": "https://i.scdn.co/image/ab67616100005174339b2072fe4da3c1be5abf8d",
     "Jenny Slate": "https://hips.hearstapps.com/hmg-prod/images/jennyslate-shutterstock-editorial-10074257a-1572984003.jpg?crop=1.00xw:0.819xh;0,0.181xh&resize=640:*",
+    "Walton Goggins": "https://image.tmdb.org/t/p/original/j4Dm4P2l2hHIkjEZY5pvIzeKc19.jpg",
     "Martin Scorsese": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Martin_Scorsese_MFF_2023.jpg/500px-Martin_Scorsese_MFF_2023.jpg",
+    "Kevin Spacey": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTArCuACqr4KpR3qSPLsGfkTOAyFaDN7i-rV6yIGxAKIX9rBw2Rx9_-WTS4&s=10",
     "James Gunn": "https://i.redd.it/if-james-gunn-didnt-make-gotg-what-other-marvel-project-v0-22zlrziy3ndf1.jpg?width=800&format=pjpg&auto=webp&s=d4710cf2b3e4236b4f38b990de5f062a16e28710",
     "Cristin Milioti": "https://preview.redd.it/cristin-milioti-attends-the-31st-annual-screen-actors-guild-v0-npctv1ebwzke1.jpg?width=640&crop=smart&auto=webp&s=fe7890912a7408d0123f30bfba285ec16d28ec1f",
     "Eli Preiss": "https://i.scdn.co/image/ab6761610000e5ebbabd35d0cab70a336a62b254",
     "Almost Tom": "https://i.scdn.co/image/ab6761610000e5ebfcaafa1b633c167fa26bd0b3",
+    "Gal Gadot": "https://image.tmdb.org/t/p/w500/qCJB1ACi5VjtY4ypXuv3hjAvbSu.jpg",
     "Ryan Reynolds": "https://image.tmdb.org/t/p/w500/trzgptffGvAlAT6MEu01fz47cLW.jpg",
     "Lyvee": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf3mPsI6-o-wL_TJGCrJR-FTWBNt2gXkcV9w&s",
     "Alan Ritchson": "https://media.press.amazonmgmstudios.com/userfiles/images/Reacher/Season_3/Files/Bios_Headshots/Alan_Ritchson_Headshot_by_Storm_Santos_thumb.JPG",
@@ -33235,6 +35224,7 @@
     "New Amsterdam (2018–2022)": "https://m.media-amazon.com/images/M/MV5BZjQ0Zjc5MWUtNTAxNS00Y2Q0LTgwY2EtNGU2NDFhYzkzZDcwXkEyXkFqcGc@._V1_SX300.jpg",
     "The Wonderfools (2026–)": "https://m.media-amazon.com/images/M/MV5BOTVmZjJlYjQtZDI1My00MzIxLTliYTMtMGE5MjY0YjE5YzUzXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
     "Chernobyl (2019)": "https://m.media-amazon.com/images/M/MV5BNzU0OTI4YTQtNGQ1ZS00ZjA4LTg3MTMtZjkyZWNjN2RiZDJmXkEyXkFqcGc@._V1_SX300.jpg",
+    "Maxton Hall - Die Welt zwischen uns (2024)": "https://image.tmdb.org/t/p/w780/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
     "Better Things (2016–2022)": "https://m.media-amazon.com/images/M/MV5BMTYwNTMwNDU5M15BMl5BanBnXkFtZTgwMjA3NzU0NzM@._V1_SX300.jpg",
     "Party Down (2009–2023)": "https://m.media-amazon.com/images/M/MV5BYWYwNWIzOGEtODQ0ZS00ZDBiLTg5ZDYtMjRjY2Y4NGFhNmFjXkEyXkFqcGc@._V1_SX300.jpg",
     "Mr  Mrs Smith (2024)": "https://image.tmdb.org/t/p/w780/kvJvGxsDLi3MmHzc9nregyJtOWY.jpg",
@@ -33287,6 +35277,7 @@
     "Dept Q (2025-)": "https://image.tmdb.org/t/p/w780/8WdxigrmISyE84bxViHDX2hTI4T.jpg",
     "Wilderness (2023)": "https://m.media-amazon.com/images/M/MV5BMjJlNmFiMDgtYWZjMy00MWRiLTg1ZjEtNDNjMGQ3ZDdhMmM1XkEyXkFqcGc@._V1_SX300.jpg",
     "Marvel's Daredevil (2015)": "https://image.tmdb.org/t/p/w780/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
+    "Friendzoned (2024)": "https://image.tmdb.org/t/p/w780/7xAF9gg6y1zu5u1OZTMoyyODCbx.jpg",
     "The Good Doctor (2017–2024)": "https://m.media-amazon.com/images/M/MV5BZjY0ZWNkNjMtYzdkOC00MmM4LThjYzUtN2UyZWMxODk0ZjhiXkEyXkFqcGc@._V1_SX300.jpg",
     "A Discovery of Witches (2018–2022)": "https://m.media-amazon.com/images/M/MV5BMDdmNDIyYmMtMWFhMi00NzE0LTkwYjEtNDM4ZjA3YzJkMmVmXkEyXkFqcGc@._V1_SX300.jpg",
     "Scorpion (2014–2018)": "https://m.media-amazon.com/images/M/MV5BYzc2ZGI1MDUtYzk2Yi00ZTlhLWE0NjgtZjRjZmJiZWVkMjg0XkEyXkFqcGc@._V1_SX300.jpg",
@@ -33307,6 +35298,7 @@
     "The Mentalist (2008–2015)": "https://m.media-amazon.com/images/M/MV5BMTQ5OTgzOTczM15BMl5BanBnXkFtZTcwMDM2OTY4MQ@@._V1_SX300.jpg",
     "Maximum Pleasure Guaranteed (2026)": "https://image.tmdb.org/t/p/w780/oeD9rnfk7AohNiJTRoCx4SOKhXj.jpg",
     "The Morning Show (2019–)": "https://m.media-amazon.com/images/M/MV5BYTY1YjM0Y2QtODFkMy00ZDc4LTg3MWMtMDE4MGY5NzFjYTRhXkEyXkFqcGc@._V1_SX300.jpg",
+    "The Resident (2018)": "https://image.tmdb.org/t/p/w780/2IkYQJlT26yXef2iot7dhRtavSC.jpg",
     "The Ranch (2016–2020)": "https://m.media-amazon.com/images/M/MV5BMTYxOTU5ODE0OV5BMl5BanBnXkFtZTgwNzM0MzQ1MDI@._V1_SX300.jpg",
     "Kleo (2022–)": "https://m.media-amazon.com/images/M/MV5BOGZlYWZmYjktYmM0ZC00MTIyLWFlZmMtYzhiNzc3OGMzNDJjXkEyXkFqcGc@._V1_SX300.jpg",
     "Freaks and Geeks (1999–2000)": "https://m.media-amazon.com/images/M/MV5BNDk4MTRlZjMtYTMxYi00ZjdkLWEyYjYtZjg1NjBlMzY2MDIzXkEyXkFqcGc@._V1_SX300.jpg",
@@ -33333,6 +35325,7 @@
     "Respira (2024–)": "https://m.media-amazon.com/images/M/MV5BY2NhZDM0NDctYTNhOC00ZjkzLThhOGMtZDRiMTU0Y2ZkNDAyXkEyXkFqcGc@._V1_SX300.jpg",
     "The Last Thing He Told Me (2023–)": "https://m.media-amazon.com/images/M/MV5BNTRmZjkxM2UtMmRmMy00ZjZiLWE1NzctMGZmYjIzZmM0ZGI0XkEyXkFqcGc@._V1_SX300.jpg",
     "Ahsoka (2023–)": "https://m.media-amazon.com/images/M/MV5BYWQ3NmQxZTEtNDc2MS00ODExLWE3ZDEtZTU2N2Y2NjAyNmY5XkEyXkFqcGc@._V1_SX300.jpg",
+    "The Night Agent (2023)": "https://image.tmdb.org/t/p/w780/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
     "Mindhunter (2017–2019)": "https://m.media-amazon.com/images/M/MV5BYTk4NDA4MGMtNjliOC00MjExLWI1YzctOTc4NWIxM2I1YjM5XkEyXkFqcGc@._V1_SX300.jpg",
     "Frayed (2019-2021)": "https://image.tmdb.org/t/p/w780/g4cdvm4RGeIs3n5NwIYroFoaum3.jpg",
     "Modern Family (2009–2020)": "https://m.media-amazon.com/images/M/MV5BYzFlOWFjNzQtODViNC00NzgzLThhZmItZTc1N2VlZDgwODUwXkEyXkFqcGc@._V1_SX300.jpg",
@@ -33372,6 +35365,7 @@
     "The Last of Us (2023–)": "https://m.media-amazon.com/images/M/MV5BYWI3ODJlMzktY2U5NC00ZjdlLWE1MGItNWQxZDk3NWNjN2RhXkEyXkFqcGc@._V1_SX300.jpg",
     "The Boys (2019–2026)": "https://m.media-amazon.com/images/M/MV5BZjU4OWNiYzQtMzc1NS00NjZlLTgyYTctZWY4ZmEzMTkxYjA4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
     "Person of Interest (2011–2016)": "https://m.media-amazon.com/images/M/MV5BOTcxNDJiMTUtN2ZhZS00OGE1LWJmZmYtN2VhYThiZTBhYWM1XkEyXkFqcGc@._V1_SX300.jpg",
+    "Young Sherlock (2026)": "https://image.tmdb.org/t/p/w780/h3s0Cd2JppeWA4UjTuSRauL52P7.jpg",
     "I Will Find You (2026–)": "https://m.media-amazon.com/images/M/MV5BYWFkOGU5ZTYtZTlhMi00NThiLWI3ZDEtMGQ2Y2UzNjlkZTUxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Star Wars Rebels (2014)": "https://image.tmdb.org/t/p/w780/eLrScs6Bs26JMcS8hiZhf7YRROr.jpg",
     "Castle (2009–2016)": "https://m.media-amazon.com/images/M/MV5BMjM2NjU0ODU0NF5BMl5BanBnXkFtZTgwMDAwMzg5NjE@._V1_SX300.jpg",
@@ -33402,6 +35396,7 @@
     "Little House on the Prairie (2025–)": "https://m.media-amazon.com/images/M/MV5BODQyNzI4Y2EtODE4ZC00MjFjLTg1ZjMtYzJkNDYwZjUxZjQ1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "How I Met Your Mother (2005–2014)": "https://m.media-amazon.com/images/M/MV5BNjg1MDQ5MjQ2N15BMl5BanBnXkFtZTYwNjI5NjA3._V1_SX300.jpg",
     "Perdiendo el juicio (2025)": "https://m.media-amazon.com/images/M/MV5BMzc2YjY1NjgtNTg0OS00YjNiLThlYjctYmM3OGYyMzIwZjE1XkEyXkFqcGc@._V1_SX300.jpg",
+    "Sherlock (2010)": "https://image.tmdb.org/t/p/w780/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
     "Schwarzes Gold (2025–)": "https://m.media-amazon.com/images/M/MV5BN2FhYTEzYWQtZmQ5ZS00OTc3LWEwM2QtMmM0ZGEwNGU0ZWIwXkEyXkFqcGc@._V1_SX300.jpg",
     "Poker Face (2023–2025)": "https://m.media-amazon.com/images/M/MV5BZmEwZWEyMTktMmVmMy00YjE4LWEzNWEtMjc2Zjk5NWM3MjkxXkEyXkFqcGc@._V1_SX300.jpg",
     "Off Campus (2026–)": "https://m.media-amazon.com/images/M/MV5BMDA0NzAzNDktYjBiOS00ZjFjLThhZTYtNzlkMDMzOTgxZTk5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
@@ -33483,12 +35478,14 @@
     "Damaged (2024)": "https://m.media-amazon.com/images/M/MV5BMjY2MjllMTgtMzhlOC00NGQ5LTg3YjctMmMzZDExNTkwMTY0XkEyXkFqcGc@._V1_SX300.jpg",
     "Twilight (2008)": "https://m.media-amazon.com/images/M/MV5BMTQ2NzUxMTAxN15BMl5BanBnXkFtZTcwMzEyMTIwMg@@._V1_SX300.jpg",
     "Gangster Squad (2013)": "https://m.media-amazon.com/images/M/MV5BMTcwMjAyMTUzMl5BMl5BanBnXkFtZTcwODgxNzk1OA@@._V1_SX300.jpg",
+    "The Electric State (2025)": "https://image.tmdb.org/t/p/w780/sI2NiMU8o65hmIMY0JI9CjJ0p7f.jpg",
     "Extremely Wicked Shockingly Evil and Vile (2019)": "https://m.media-amazon.com/images/M/MV5BZDgyMjM4ZmYtYTcyZi00YzhhLTkwNzgtMTVhYTdmNjkxMzIzXkEyXkFqcGc@._V1_SX300.jpg",
     "The Intern (2015)": "https://m.media-amazon.com/images/M/MV5BMTUyNjE5NjI5OF5BMl5BanBnXkFtZTgwNzYzMzU3NjE@._V1_SX300.jpg",
     "EuroTrip (2004)": "https://m.media-amazon.com/images/M/MV5BYzgzNWMyYjgtYjFmNi00MDdmLTk4MjAtYzMxMjI3MWU2MzcxXkEyXkFqcGc@._V1_SX300.jpg",
     "Color Book (2026)": "https://m.media-amazon.com/images/M/MV5BNDNhMTQ2NGItZjc2YS00YmM2LWEyYTAtMGJjM2NlMzBiYTc3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
     "The Devil All the Time (2020)": "https://image.tmdb.org/t/p/w780/bVL7LGq528h3KzeNI90HOVbV5uW.jpg",
     "Project Hail Mary (2026)": "https://m.media-amazon.com/images/M/MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc@._V1_SX300.jpg",
+    "The Host (2013)": "https://image.tmdb.org/t/p/w780/1mfIZw6WgkCX310eoe0Ys14c3Fi.jpg",
     "Mercy (2026)": "https://m.media-amazon.com/images/M/MV5BMWJmYjcwMTMtMDU1ZC00ZGI5LTlmZDAtODI3NDA2ZTE5ZGVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "The Sweetest Thing (2002)": "https://m.media-amazon.com/images/M/MV5BNjEzNmRjZTgtYzNjYi00ZTI3LWE0MDQtMWIwMzRiYTBmNTVhXkEyXkFqcGc@._V1_SX300.jpg",
     "The King's Man (2021)": "https://m.media-amazon.com/images/M/MV5BNjY3YTY3MGMtMjVmYS00ZmM3LWIxMDAtYWVhZTAyZDMwNmMwXkEyXkFqcGc@._V1_SX300.jpg",
@@ -33503,13 +35500,19 @@
     "Invitation to a Murder (2023)": "https://m.media-amazon.com/images/M/MV5BMWRmZjEzMjYtZjUzYS00NzRiLWI0NWUtMTNjYjhkZWQ1OTFjXkEyXkFqcGc@._V1_SX300.jpg",
     "The Royal Treatment (2022)": "https://m.media-amazon.com/images/M/MV5BN2FhOTliZGUtODA5NS00ZTA3LThmZWYtODFiOGU2N2M1NjAzXkEyXkFqcGc@._V1_SX300.jpg",
     "Riders of Justice (2021)": "https://m.media-amazon.com/images/M/MV5BMzBhYjAwY2EtNmM2MC00ZGU0LWI5M2UtNDk0ZTNjYjYzYWI5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "The Company You Keep (2012)": "https://image.tmdb.org/t/p/w780/AvAyJbl7d0Gm0GRJlPPW8n4XrdT.jpg",
     "Who Am I (2014)": "https://m.media-amazon.com/images/M/MV5BZDFmNDY0NWUtMzZhYS00ZDk4LTg0MWItMTg5MDliZWExNmI4XkEyXkFqcGc@._V1_SX300.jpg",
+    "Two Can Play That Game (2001)": "https://image.tmdb.org/t/p/w780/oDWVsSJMXvDeX9KohSOtfqCFD7e.jpg",
     "Indiana Jones and the Dial of Destiny (2023)": "https://image.tmdb.org/t/p/w780/Af4bXE63pVsb2FtbW8uYIyPBadD.jpg",
+    "Sacrifice (2026)": "https://image.tmdb.org/t/p/w780/o4iceiahzncK2yMnG6lnb4JSheq.jpg",
+    "Spider-Man - No Way Home (2021)": "https://image.tmdb.org/t/p/w780/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
     "Solo - A Star Wars Story (2018)": "https://m.media-amazon.com/images/M/MV5BOTM2NTI3NTc3Nl5BMl5BanBnXkFtZTgwNzM1OTQyNTM@._V1_SX300.jpg",
     "The Bounty Hunter (2010)": "https://image.tmdb.org/t/p/w780/fJPKar0jnAsS09l3xfP6LL8sUkX.jpg",
     "Following (1999)": "https://image.tmdb.org/t/p/w780/3bX6VVSMf0dvzk5pMT4ALG5A92d.jpg",
     "Me and Earl and the Dying Girl (2015)": "https://m.media-amazon.com/images/M/MV5BNTA1NzUzNjY4MV5BMl5BanBnXkFtZTgwNDU0MDI0NTE@._V1_SX300.jpg",
+    "Enola Holmes 3 (2026)": "https://image.tmdb.org/t/p/w780/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
     "Oppenheimer (2023)": "https://m.media-amazon.com/images/M/MV5BN2JkMDc5MGQtZjg3YS00NmFiLWIyZmQtZTJmNTM5MjVmYTQ4XkEyXkFqcGc@._V1_SX300.jpg",
+    "Happiest Season (2020)": "https://image.tmdb.org/t/p/w780/vzec9kkOSE93tygyfOktedkeOQ.jpg",
     "Eenie Meanie (2025)": "https://image.tmdb.org/t/p/w780/12Va3oO3oYUdOd75zM57Nx1976a.jpg",
     "Uncharted (2022)": "https://m.media-amazon.com/images/M/MV5BYjQxYWNiNzgtOTc2Yi00OGEwLTk5MjAtODdiZTk0ZDJlZGY4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Léon - The Professional (1994)": "https://image.tmdb.org/t/p/w780/bxB2q91nKYp8JNzqE7t7TWBVupB.jpg",
@@ -33539,6 +35542,7 @@
     "Babystar (2025)": "https://m.media-amazon.com/images/M/MV5BMjQ0YjAzZGEtYjgyOC00ZTdhLWE1YTQtZWZhOGRjZjk4N2ZiXkEyXkFqcGc@._V1_.jpg",
     "The House of Tomorrow (2017)": "https://m.media-amazon.com/images/M/MV5BMTY4MTkxNTMzMF5BMl5BanBnXkFtZTgwMTI0OTg5NDM@._V1_SX300.jpg",
     "Fantastic Beasts and Where to Find Them (2016)": "https://m.media-amazon.com/images/M/MV5BMjMxOTM1OTI4MV5BMl5BanBnXkFtZTgwODE5OTYxMDI@._V1_SX300.jpg",
+    "The Amazing Spider-Man 2 (2014)": "https://image.tmdb.org/t/p/w780/dGjoPttcbKR5VWg1jQuNFB247KL.jpg",
     "Fancy Dance (2024)": "https://image.tmdb.org/t/p/w780/kMOqbt2cdWryPJIrxnwzplPNmF6.jpg",
     "A Serious Man (2009)": "https://m.media-amazon.com/images/M/MV5BYTQ0MWU5ODItMmY0Yy00NTM1LWJjMmItMjg4MDgwMTE5YmY5XkEyXkFqcGc@._V1_SX300.jpg",
     "The Maze Runner (2014)": "https://m.media-amazon.com/images/M/MV5BMjUyNTA3MTAyM15BMl5BanBnXkFtZTgwOTEyMTkyMjE@._V1_SX300.jpg",
@@ -33554,8 +35558,10 @@
     "Nobody (2021)": "https://image.tmdb.org/t/p/w780/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg",
     "Knocked Up (2007)": "https://m.media-amazon.com/images/M/MV5BYmIyMDA5YzgtZmNhMC00YWNlLTgwYjItOTc0ZGNjNTcwNzAxXkEyXkFqcGc@._V1_SX300.jpg",
     "Purple Hearts (2022)": "https://image.tmdb.org/t/p/w780/4JyNWkryifWbWXJyxcWh3pVya6N.jpg",
+    "Pitch Perfect (2012)": "https://image.tmdb.org/t/p/w780/gsFoJk9g8W3zgaipRrrURk7LbiF.jpg",
     "Inception (2010)": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Last Night in Soho (2021)": "https://m.media-amazon.com/images/M/MV5BODdhZjBmZTEtZmQyMy00NWY5LWJiMWQtODhjODFkZWZlMjMyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Masters of the Universe (2026)": "https://image.tmdb.org/t/p/w780/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
     "The Big Sick (2017)": "https://image.tmdb.org/t/p/w780/9fJTT8pBxxQsFILJHTtHhdYFr77.jpg",
     "Anyone But You (2023)": "https://m.media-amazon.com/images/M/MV5BZWUxYTFhMzItMmE0ZC00ODgzLTkwZWItOGUwMTI1YjQwMDJjXkEyXkFqcGc@._V1_SX300.jpg",
     "Babylon (2022)": "https://m.media-amazon.com/images/M/MV5BNGY3M2NkN2QtZTdhOS00YTNjLTgyYmMtMGY3Y2U0OTk2NjA0XkEyXkFqcGc@._V1_SX300.jpg",
@@ -33577,6 +35583,7 @@
     "The Accountant 2 (2025)": "https://m.media-amazon.com/images/M/MV5BYjFiY2I0NTEtNjdjNy00MTljLThkOWYtMzNiYjYyMDcxYjhkXkEyXkFqcGc@._V1_SX300.jpg",
     "Peaky Blinders - The Immortal Man (2026)": "https://m.media-amazon.com/images/M/MV5BNTdlNTNjNjctYTg2MC00NTFlLTliNTctODFiZjZmNWRkYTVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Finding Emily (2026)": "https://m.media-amazon.com/images/M/MV5BN2MzZDk2Y2ItYzNiZS00Y2Y3LTg2NzYtMmI3NmI4NGFhYzBmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Emily the Criminal (2022)": "https://image.tmdb.org/t/p/w780/iZvzMpREGiqDQ5eYbx8z70qPgst.jpg",
     "Dune - Part One (2021)": "https://m.media-amazon.com/images/M/MV5BNWIyNmU5MGYtZDZmNi00ZjAwLWJlYjgtZTc0ZGIxMDE4ZGYwXkEyXkFqcGc@._V1_SX300.jpg",
     "Jurassic World - Dominion (2022)": "https://m.media-amazon.com/images/M/MV5BZGExMWU2NWMtNzczYi00NjQ4LTk2YzctZGZkYmRmMDdhMjllXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
     "The 40 Year Old Virgin (2005)": "https://image.tmdb.org/t/p/w780/mVeoqL37gzhMXQVpONi9DGOQ3tZ.jpg",
@@ -33601,6 +35608,7 @@
     "Vorstadtkrokodile (2009)": "https://m.media-amazon.com/images/M/MV5BMjA0NjA2NTU0N15BMl5BanBnXkFtZTcwNDY1NDY1Mg@@._V1_SX300.jpg",
     "Memento (2000)": "https://image.tmdb.org/t/p/w780/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
     "ET the Extra-Terrestrial (1982)": "https://m.media-amazon.com/images/M/MV5BYTNhNmY0YWMtMTczYi00MTA0LThhMmUtMTIxYzE0Y2QwMzRlXkEyXkFqcGc@._V1_SX300.jpg",
+    "The Amazing Spider-Man (2012)": "https://image.tmdb.org/t/p/w780/jexoNYnPd6vVrmygwF6QZmWPFdu.jpg",
     "The Neon Demon (2016)": "https://image.tmdb.org/t/p/w780/3rBo2AfWSlvsPmYFdJsNUMfkNIo.jpg",
     "Apex (2026)": "https://image.tmdb.org/t/p/w780/eTp7gSPkSF3Aw79mNx1NkBP1PZT.jpg",
     "tick tick BOOM! (2021)": "https://m.media-amazon.com/images/M/MV5BOGYyNGJmNzctYzZjZi00MzUzLTg3YTYtYjk0OTNjMzA1OTE4XkEyXkFqcGc@._V1_SX300.jpg",
@@ -33611,6 +35619,7 @@
     "Oblivion (2013)": "https://m.media-amazon.com/images/M/MV5BMTQwMDY0MTA4MF5BMl5BanBnXkFtZTcwNzI3MDgxOQ@@._V1_SX300.jpg",
     "This Is Christmas (2022)": "https://m.media-amazon.com/images/M/MV5BODc3NmY4YzktYzhjMi00MmViLWI4ZWEtOTk3NDc5NzEwZTUyXkEyXkFqcGc@._V1_SX300.jpg",
     "Bounce (2000)": "https://image.tmdb.org/t/p/w780/w7X4M14WV7KrkkvXd64lcLh79sR.jpg",
+    "Supergirl (2026)": "https://image.tmdb.org/t/p/w780/1QCWdqzTfh2x9UylVpspIU6QTuM.jpg",
     "All About Steve (2009)": "https://m.media-amazon.com/images/M/MV5BMTA5MTQxOTE2OTReQTJeQWpwZ15BbWU3MDY5NzI4NzI@._V1_SX300.jpg",
     "The Hobbit - The Desolation of Smaug (2013)": "https://m.media-amazon.com/images/M/MV5BMzU0NDY0NDEzNV5BMl5BanBnXkFtZTgwOTIxNDU1MDE@._V1_QL75_UY562_CR0,0,380,562_.jpg",
     "A Haunting in Venice (2023)": "https://image.tmdb.org/t/p/w780/l6iwxT0NbVw6QiF08YTIuTnXS82.jpg",
@@ -33630,13 +35639,16 @@
     "Despicable Me 4 (2024)": "https://m.media-amazon.com/images/M/MV5BNzY0ZTlhYzgtOTgzZC00ZTg2LTk4NTEtZDllM2E2NGE5Njg2XkEyXkFqcGc@._V1_SX300.jpg",
     "John Wick - Chapter 4 (2023)": "https://m.media-amazon.com/images/M/MV5BY2Q2ZmI5ZjUtNWVhMC00YzJkLTlmYjMtY2RmZDhkNzEzYjZhXkEyXkFqcGc@._V1_SX300.jpg",
     "Adventureland (2009)": "https://m.media-amazon.com/images/M/MV5BMTI1NTYyMjA2N15BMl5BanBnXkFtZTcwNjU1OTA0Mg@@._V1_SX300.jpg",
+    "Anna (2019)": "https://image.tmdb.org/t/p/w780/2U0oAVAE0lDRhNmJPPYhDW9kQ8t.jpg",
     "Casino Royale (2006)": "https://m.media-amazon.com/images/M/MV5BMWQ1ZDM4NDktMWY0NC00MjcxLWJlMDMtNmE2MGVhYzRjMWQ0XkEyXkFqcGc@._V1_SX300.jpg",
     "The Accountant (2016)": "https://m.media-amazon.com/images/M/MV5BNDc5Mzg2NTYxNV5BMl5BanBnXkFtZTgwMjQ2ODAwOTE@._V1_SX300.jpg",
     "The Tender Bar (2021)": "https://m.media-amazon.com/images/M/MV5BNTg3NzI1ODItOTBkMC00MjViLWFlOTItYzBkNDMyMTZiMWIxXkEyXkFqcGc@._V1_SX300.jpg",
+    "Happy Anniversary (2018)": "https://image.tmdb.org/t/p/w780/nQYX248aotb6ma6QxJ14utYEYoD.jpg",
     "Lean On Me (1989)": "https://image.tmdb.org/t/p/w780/7xOyz2NlaoqZ6xIjJh0Goptm0tP.jpg",
     "Love Simon (2018)": "https://image.tmdb.org/t/p/w780/snIsqVPmlu4LPjvToHpDotxa7Eh.jpg",
     "Guess Who (2005)": "https://m.media-amazon.com/images/M/MV5BNDBjMmI2MjgtMmVlNS00NzgxLTlmYjYtNWM5YzcxMGQwNjhhXkEyXkFqcGc@._V1_SX300.jpg",
     "Notting Hill (1999)": "https://m.media-amazon.com/images/M/MV5BZjY3YWI5OTMtYTdlNy00ZTZiLWEwYjItN2M1MGVkMDM4ZDExXkEyXkFqcGc@._V1_SX300.jpg",
+    "Enola Holmes 2 (2022)": "https://image.tmdb.org/t/p/w780/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg",
     "Argylle (2024)": "https://m.media-amazon.com/images/M/MV5BNDkzMTU2OWUtZjA2ZS00ZmYxLWE2MzgtZDlhZDc1YjM4Yjk5XkEyXkFqcGc@._V1_SX300.jpg",
     "The Dark Knight Rises (2012)": "https://image.tmdb.org/t/p/w780/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
     "Harry Potter and the Deathly Hallows - Part 1 (2010)": "https://m.media-amazon.com/images/M/MV5BMTQ2OTE1Mjk0N15BMl5BanBnXkFtZTcwODE3MDAwNA@@._V1_SX300.jpg",
@@ -33646,6 +35658,7 @@
     "The Prestige (2006)": "https://m.media-amazon.com/images/M/MV5BMTM3MzQ5MjQ5OF5BMl5BanBnXkFtZTcwMTQ3NzMzMw@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
     "Now You See Me (2013)": "https://m.media-amazon.com/images/M/MV5BMTY0NDY3MDMxN15BMl5BanBnXkFtZTcwOTM5NzMzOQ@@._V1_SX300.jpg",
     "500 Days of Summer (2009)": "https://m.media-amazon.com/images/M/MV5BMTk5MjM4OTU1OV5BMl5BanBnXkFtZTcwODkzNDIzMw@@._V1_SX300.jpg",
+    "Pitch Perfect 2 (2015)": "https://image.tmdb.org/t/p/w780/fQaEGzFmvTYu3G641WV0Tg9auAt.jpg",
     "The Instigators (2024)": "https://m.media-amazon.com/images/M/MV5BYTExNzBhOTAtOGIyYy00MzY5LWFjOWYtZDE2NDE0ZmI3Y2Q3XkEyXkFqcGc@._V1_SX300.jpg",
     "I Love You Man (2009)": "https://m.media-amazon.com/images/M/MV5BMTU4MjI5NTEyNV5BMl5BanBnXkFtZTcwNjQ1NTMzMg@@._V1_SX300.jpg",
     "Plus One (2019)": "https://m.media-amazon.com/images/M/MV5BYzUyYjcxNmQtM2ZkZC00NzBjLThjYjktYjVkODBhYTA0OTI4XkEyXkFqcGc@._V1_SX300.jpg",
@@ -33666,6 +35679,7 @@
     "Companion (2025)": "https://m.media-amazon.com/images/M/MV5BYjkyZTA5NzAtYWU3Zi00MWM4LTgxNzAtNDQxY2JmNjMwYjk4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Venom - Let There Be Carnage (2021)": "https://m.media-amazon.com/images/M/MV5BZGIxMTU1MjItM2FmMi00YmFiLTgwNDMtMTczYmVjYTBhNGZhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Death of a Unicorn (2025)": "https://m.media-amazon.com/images/M/MV5BNjUzMjhkZjktNTU5Mi00MzhmLWJhMTQtZjhkYjczOTEzM2M5XkEyXkFqcGc@._V1_SX300.jpg",
+    "Ice Age (2002)": "https://image.tmdb.org/t/p/w780/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
     "Celeste  Jesse Forever (2012)": "https://m.media-amazon.com/images/M/MV5BMTM0Mzk3MTY1N15BMl5BanBnXkFtZTcwNDcwNTg5Nw@@._V1_SX300.jpg",
     "Insomnia (2002)": "https://image.tmdb.org/t/p/w780/riVXh3EimGO0y5dgQxEWPRy5Itg.jpg",
     "No Reservations (2007)": "https://m.media-amazon.com/images/M/MV5BMTI1NzQ5MzU1OV5BMl5BanBnXkFtZTcwNzExODU0MQ@@._V1_SX300.jpg",
@@ -33673,10 +35687,12 @@
     "Gail Daughtry and the Celebrity Sex Pass (2026)": "https://m.media-amazon.com/images/M/MV5BZTFjOGJhNzEtMWUxMC00Yjc1LWE1MTUtODc4Yzk3MzVjMWUyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "Blink Twice (2024)": "https://m.media-amazon.com/images/M/MV5BMzczYmQ0NTUtMTM5OS00Mzc4LWExZDYtOWE4YjRkOWJkYWRlXkEyXkFqcGc@._V1_SX300.jpg",
     "Trap (2024)": "https://m.media-amazon.com/images/M/MV5BMzJiN2UyZjgtMjQ3MS00MDhhLTg5ZDItZmVjMTU3MTcwNzE4XkEyXkFqcGc@._V1_SX300.jpg",
+    "A Dog's Purpose (2017)": "https://image.tmdb.org/t/p/w780/3jcNvhtVQe5Neoffdic39fRactM.jpg",
     "The Rewrite (2014)": "https://image.tmdb.org/t/p/w780/IrJiEtUa2OhZvFEM2pseyaxChd.jpg",
     "Set It Up (2018)": "https://m.media-amazon.com/images/M/MV5BMTk0MDUyMzA1OF5BMl5BanBnXkFtZTgwNzA4NzE1NTM@._V1_SX300.jpg",
     "Jurassic World - Fallen Kingdom (2018)": "https://m.media-amazon.com/images/M/MV5BNzIxMjYwNDEwN15BMl5BanBnXkFtZTgwMzk5MDI3NTM@._V1_SX300.jpg",
     "Inside (2023)": "https://m.media-amazon.com/images/M/MV5BYWJkY2I3NWQtYWZiMC00MjFjLWIyOGItMjZlNWJkYmRiODdkXkEyXkFqcGc@._V1_SX300.jpg",
+    "Brave (2012)": "https://image.tmdb.org/t/p/w780/1XAuDtMWpL0sYSFK0R6EZate2Ux.jpg",
     "Hanna (2011)": "https://m.media-amazon.com/images/M/MV5BNTAzMTg1NjY0NF5BMl5BanBnXkFtZTcwODc3MTgzNA@@._V1_SX300.jpg",
     "Shaun of the Dead (2004)": "https://image.tmdb.org/t/p/w780/dgXPhzNJH8HFTBjXPB177yNx6RI.jpg",
     "Love and Monsters (2020)": "https://m.media-amazon.com/images/M/MV5BN2I1MGNiOWMtYmFlNC00MDYxLTkzODEtZDhiMTg5MjYzNTQxXkEyXkFqcGc@._V1_SX300.jpg",
@@ -33711,6 +35727,7 @@
     "Eternity (2025)": "https://m.media-amazon.com/images/M/MV5BNzlmZTNiOTAtNzhlOC00ZTA1LWJhNTgtMDQ4YmY4NWIyNTA4XkEyXkFqcGc@._V1_QL75_UX380_CR0,15,380,562_.jpg",
     "Avatar - Fire and Ash (2025)": "https://m.media-amazon.com/images/M/MV5BZDYxY2I1OGMtN2Y4MS00ZmU1LTgyNDAtODA0MzAyYjI0N2Y2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Leap Year (2010)": "https://m.media-amazon.com/images/M/MV5BMTgzMTQ2MDQxMF5BMl5BanBnXkFtZTcwODEzOTg5Mg@@._V1_SX300.jpg",
+    "Don Jon (2013)": "https://image.tmdb.org/t/p/w780/uh8bwvgGXeUKzdL4oSul9zxyTcd.jpg",
     "Rosebush Pruning (2026)": "https://m.media-amazon.com/images/M/MV5BMTBmYzRhNzgtZWM4MS00ZDEwLTgzYzAtNGQ5NzRlNjRlMjBhXkEyXkFqcGc@._V1_SX300.jpg",
     "Murder on the Orient Express (2017)": "https://image.tmdb.org/t/p/w780/7GtdJU6iAg6fjQu3E3zta3bIAQh.jpg",
     "A Different Man (2024)": "https://m.media-amazon.com/images/M/MV5BYTQ0NDI2NzItZjNiOC00ZDc0LWJiNGMtMzZmMGM2NmVjMmJkXkEyXkFqcGc@._V1_SX300.jpg",
@@ -33718,18 +35735,20 @@
     "Megalopolis (2024)": "https://m.media-amazon.com/images/M/MV5BOTQ2MTcwODgtOTg3Yi00M2RmLWEyMDQtY2IzZmRlYzM3YzhjXkEyXkFqcGc@._V1_SX300.jpg",
     "Me Before You (2016)": "https://m.media-amazon.com/images/M/MV5BMTQ2NjE4NDE2NV5BMl5BanBnXkFtZTgwOTcwNDE5NzE@._V1_SX300.jpg",
     "What's Your Number (2011)": "https://image.tmdb.org/t/p/w780/eqn3UeXMY9W1Ow3jIZ6COqbjUWX.jpg",
+    "Sherlock Holmes (2009)": "https://image.tmdb.org/t/p/w780/momkKuWburNTqKBF6ez7rvhYVhE.jpg",
     "Over Your Dead Body (2026)": "https://m.media-amazon.com/images/M/MV5BMWU2M2YyNTMtZGM4ZC00MDcwLWI3NmItZWM0YjIyOTEyNDZhXkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
     "Schindler's List (1994)": "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
     "Love Actually (2003)": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_SX300.jpg",
     "Instant Family (2018)": "https://m.media-amazon.com/images/M/MV5BZjM3NTYzYWItMzY0YS00NjliLTg3MzktYzZkM2Q5YTA5MDExXkEyXkFqcGc@._V1_SX300.jpg",
     "Harry Potter and the Order of the Phoenix (2007)": "https://m.media-amazon.com/images/M/MV5BYWJmM2M1YzItMjY1Ni00YzRmLTg5YWYtNDFmNTJjNzQ0ODkyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Tramps (2016)": "https://image.tmdb.org/t/p/w780/baXRDIafCF0qVkpySLpQp8bQMEv.jpg",
     "Interstellar (2014)": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Manitou's Canoe (2025)": "https://m.media-amazon.com/images/M/MV5BMjA5OGZmNjEtZmFhYS00NWM3LTlhZjItZmIxMzA0NWVhMmY4XkEyXkFqcGc@._V1_SX300.jpg",
     "The End of Oak Street (2026)": "https://image.tmdb.org/t/p/w780/3SifFCwwFzXdU1Ew0nA4Z92Bs15.jpg",
     "Eden (2024)": "https://m.media-amazon.com/images/M/MV5BMmU3YjQ1YzAtMGU4OS00MWJkLTg2NGMtM2NmMmQ3NTM3NjNjXkEyXkFqcGc@._V1_SX300.jpg",
     "The Adam Project (2022)": "https://image.tmdb.org/t/p/w780/wFjboE0aFZNbVOF05fzrka9Fqyx.jpg",
     "People We Meet on Vacation (2026)": "https://m.media-amazon.com/images/M/MV5BYmNiY2Y0NmQtNDg4ZS00MTBiLTg4YjItOTgxYzI3ZjIwM2FlXkEyXkFqcGc@._V1_SX300.jpg",
-    "One Night Only (2026)": "https://m.media-amazon.com/images/M/MV5BMjQ5MmMxMjItNWQ5NC00OGI1LWFjNTYtYjA3NjNmM2EzNmIyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "One Night Only (2026)": "https://image.tmdb.org/t/p/w780/9LGEqZvzI7Tsosf8srwEY48rZsD.jpg",
     "Miss Peregrine's Home for Peculiar Children (2016)": "https://m.media-amazon.com/images/M/MV5BMTU0Nzc5NzI5NV5BMl5BanBnXkFtZTgwNTk1MDE4MDI@._V1_SX300.jpg",
     "Watching the Detectives (2007)": "https://m.media-amazon.com/images/M/MV5BNTRhYWM5YTQtNDFkNC00OGIzLWIxYjYtZDliYTRjOGE1ZDAyXkEyXkFqcGc@._V1_SX300.jpg",
     "Percy Jackson - Sea of Monsters (2013)": "https://image.tmdb.org/t/p/w780/tAu90qEpLqwqiZLsMqpaMVr55oN.jpg",
@@ -33748,6 +35767,7 @@
     "Edie Arnold Is a Loser (2026)": "https://image.tmdb.org/t/p/w780/kADQqkAuo3WEXe5zbj42WWS6ARO.jpg",
     "Little Booms (2025)": "https://image.tmdb.org/t/p/w780/x8niR8sotUyH7QejI8zpzbUHKQ2.jpg",
     "Backrooms (2026)": "https://image.tmdb.org/t/p/w780/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+    "Spider-Man - Homecoming (2017)": "https://image.tmdb.org/t/p/w780/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
     "Harry Potter and the Chamber of Secrets (2002)": "https://m.media-amazon.com/images/M/MV5BNGJhM2M2MWYtZjIzMC00MDZmLThkY2EtOWViMDhhYjRhMzk4XkEyXkFqcGc@._V1_SX300.jpg",
     "Despicable Me (2010)": "https://m.media-amazon.com/images/M/MV5BMTY3NjY0MTQ0Nl5BMl5BanBnXkFtZTcwMzQ2MTc0Mw@@._V1_SX300.jpg",
     "Dunkirk (2017)": "https://image.tmdb.org/t/p/w780/b4Oe15CGLL61Ped0RAS9JpqdmCt.jpg",
@@ -33766,6 +35786,7 @@
     "Grosse Pointe Blank (1997)": "https://image.tmdb.org/t/p/w780/7lQ0MSNQqBTYpXTTZL82u1n95Z3.jpg",
     "Baby Driver (2017)": "https://m.media-amazon.com/images/M/MV5BMjM3MjQ1MzkxNl5BMl5BanBnXkFtZTgwODk1ODgyMjI@._V1_SX300.jpg",
     "Despicable Me 2 (2013)": "https://m.media-amazon.com/images/M/MV5BMTQxNzY1MjI5NF5BMl5BanBnXkFtZTcwNTI0MDY1OQ@@._V1_SX300.jpg",
+    "2 Days in Paris (2007)": "https://image.tmdb.org/t/p/w780/4yf8vcgJtADTTPP0Ltq2KhqLfdE.jpg",
     "The Wedding Singer (1998)": "https://image.tmdb.org/t/p/w780/zVvyTrcZQb7kC2DPDzyo25WcxXp.jpg",
     "My Name Is Vendetta (2022)": "https://m.media-amazon.com/images/M/MV5BODBiZDNmMDgtODQ3NS00NjFmLWIyNTEtMDFlZTA5MzNlYjU4XkEyXkFqcGc@._V1_SX300.jpg",
     "Skyfall (2012)": "https://m.media-amazon.com/images/M/MV5BNjAzMWNkODUtM2FlMi00NzgyLWJhMGUtMWEyNDYyZGFiN2RlXkEyXkFqcGc@._V1_SX300.jpg",
@@ -33819,6 +35840,7 @@
     "Stuck in Love (2012)": "https://m.media-amazon.com/images/M/MV5BMTU1NzI5MDU3OV5BMl5BanBnXkFtZTcwNTE0NDMzOQ@@._V1_SX300.jpg",
     "Jurassic Park (1993)": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_SX300.jpg",
     "Easy A (2010)": "https://m.media-amazon.com/images/M/MV5BMjE1MzU1Mjg1OF5BMl5BanBnXkFtZTcwNDc3NDQ2Mw@@._V1_SX300.jpg",
+    "Enola Holmes (2020)": "https://image.tmdb.org/t/p/w780/riYInlsq2kf1AWoGm80JQW5dLKp.jpg",
     "Kill the Jockey (2024)": "https://m.media-amazon.com/images/M/MV5BM2M2ZWQ4MDctMmEwZi00MDM1LTg1ODgtMTc2Y2Y4ZTg4NzdmXkEyXkFqcGc@._V1_SX300.jpg",
     "Cruella (2021)": "https://image.tmdb.org/t/p/w780/hjS9mH8KvRiGHgjk6VUZH7OT0Ng.jpg",
     "Jack Reacher (2012)": "https://m.media-amazon.com/images/M/MV5BMTM1NjUxMDI3OV5BMl5BanBnXkFtZTcwNjg1ODM3OA@@._V1_SX300.jpg",
@@ -33857,6 +35879,7 @@
     "Voicemails for Isabelle (2026)": "https://m.media-amazon.com/images/M/MV5BMTE3MmE2MTYtMjA4OC00ZTIxLWFlNWYtZjk4ZTBkZDdiYzU0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "Night Hunter (2018)": "https://m.media-amazon.com/images/M/MV5BMDU1NmIwNTItYjdhMC00OTZlLTk0NWMtYTNlNmE0NjgyOWNhXkEyXkFqcGc@._V1_SX300.jpg",
     "The Interview (2014)": "https://m.media-amazon.com/images/M/MV5BMTQzMTcwMzgyMV5BMl5BanBnXkFtZTgwMzAyMzQ2MzE@._V1_SX300.jpg",
+    "Sherlock Holmes - A Game of Shadows (2011)": "https://image.tmdb.org/t/p/w780/2HsHurlnTOyU6yUS14gY6BQCyRs.jpg",
     "Puppy Love (2023)": "https://m.media-amazon.com/images/M/MV5BMTYwYjcyNjItNGUxZi00NmE2LWFhNDQtM2E0ODQ3NTE0YTY0XkEyXkFqcGc@._V1_SX300.jpg",
     "Little Italy (2018)": "https://m.media-amazon.com/images/M/MV5BMjM3MDc2NDc2N15BMl5BanBnXkFtZTgwNzg2NjExNjM@._V1_SX300.jpg",
     "Avatar (2009)": "https://m.media-amazon.com/images/M/MV5BMDEzMmQwZjctZWU2My00MWNlLWE0NjItMDJlYTRlNGJiZjcyXkEyXkFqcGc@._V1_SX300.jpg",
@@ -33885,6 +35908,7 @@
     "My Best Friend's Wedding (1997)": "https://m.media-amazon.com/images/M/MV5BNzhlZjE4NTYtZDBlOC00NTAwLWFmMTQtMWVjNDQwZGI1MjViXkEyXkFqcGc@._V1_SX300.jpg",
     "Star Wars - Episode II - Attack of the Clones (2002)": "https://m.media-amazon.com/images/M/MV5BNTgxMjY2YzUtZmVmNC00YjAwLWJlODMtNDBhNzllNzIzMjgxXkEyXkFqcGc@._V1_SX300.jpg",
     "The Greatest Showman (2017)": "https://m.media-amazon.com/images/M/MV5BMjI1NDYzNzY2Ml5BMl5BanBnXkFtZTgwODQwODczNTM@._V1_SX300.jpg",
+    "Pretty Babies (2026)": "https://image.tmdb.org/t/p/w780/1r00PPDpmINUefE55XoyC8uYm9o.jpg",
     "Percy Jackson  the Olympians - The Lightning Thief (2010)": "https://image.tmdb.org/t/p/w780/brzpTyZ5bnM7s53C1KSk1TmrMO6.jpg",
     "No Strings Attached (2011)": "https://m.media-amazon.com/images/M/MV5BMTg2MDQ1NTEzNl5BMl5BanBnXkFtZTcwOTgxNTMyNA@@._V1_SX300.jpg",
     "How I Live Now (2013)": "https://m.media-amazon.com/images/M/MV5BMTU4NTg4NzgzMF5BMl5BanBnXkFtZTgwOTU1NTMxMDE@._V1_SX300.jpg",
@@ -33911,8 +35935,10 @@
     "The Matrix Resurrections (2021)": "https://image.tmdb.org/t/p/w780/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
     "The Old Guard 2 (2025)": "https://image.tmdb.org/t/p/w780/wqfu3bPLJaEWJVk3QOm0rKhxf1A.jpg",
     "Life Partners (2014)": "https://image.tmdb.org/t/p/w780/434samTfccB2N7zl0saWp9ev5pL.jpg",
+    "Verity (2026)": "https://image.tmdb.org/t/p/w780/dGSsPovyUW5XVekXcy7F2GyhTEh.jpg",
     "Motor City (2026)": "https://image.tmdb.org/t/p/w780/lGovcOtxugJPhfJjFKud9EbWtOA.jpg",
     "Star Wars - Episode VII - The Force Awakens (2015)": "https://m.media-amazon.com/images/M/MV5BOTAzODEzNDAzMl5BMl5BanBnXkFtZTgwMDU1MTgzNzE@._V1_SX300.jpg",
+    "Spider-Man - Far From Home (2019)": "https://image.tmdb.org/t/p/w780/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
     "Star Wars - Starfighter (2027)": "https://image.tmdb.org/t/p/w780/aUSQtKgQ0GNKJzXXJ6fY0auadjo.jpg",
     "Crazy, Stupid, Love. (2011)": "https://m.media-amazon.com/images/M/MV5BMTg2MjkwMTM0NF5BMl5BanBnXkFtZTcwMzc4NDg2NQ@@._V1_SX300.jpg",
     "The Falling (2014)": "https://m.media-amazon.com/images/M/MV5BY2FjNTlhOWYtNzNkZi00MjgwLTkzNmItYTYxMjNkMGUzNWU5XkEyXkFqcGc@._V1_SX300.jpg",
@@ -33920,6 +35946,7 @@
     "The Good Girl (2002)": "https://image.tmdb.org/t/p/w780/jpRumFobwgPzxj5YH33Wswnxdam.jpg",
     "The Divergent Series - Insurgent (2015)": "https://m.media-amazon.com/images/M/MV5BMTgxOTYxMTg3OF5BMl5BanBnXkFtZTgwMDgyMzA2NDE@._V1_SX300.jpg",
     "The Ron Clark Story (2006)": "https://image.tmdb.org/t/p/w780/gSu3GKl3fYt8yFPr8ZYAZWoQNok.jpg",
+    "Free Guy (2021)": "https://image.tmdb.org/t/p/w780/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
     "John Wick - Chapter 3 - Parabellum (2019)": "https://m.media-amazon.com/images/M/MV5BYjdlNWFlZjEtM2U0NS00ZWU5LTk1M2EtZmQxNWFiZjk0MGM5XkEyXkFqcGc@._V1_SX300.jpg",
     "Joker (2019)": "https://m.media-amazon.com/images/M/MV5BNzY3OWQ5NDktNWQ2OC00ZjdlLThkMmItMDhhNDk3NTFiZGU4XkEyXkFqcGc@._V1_SX300.jpg",
     "Dune - Part Two (2024)": "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_SX300.jpg",
